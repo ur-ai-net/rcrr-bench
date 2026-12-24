@@ -8,7 +8,7 @@ RCRR (reading-comprehension recovery) measures document-conversion quality by ou
 after a page is converted to Markdown, can an AI reader still answer validated questions
 that a human answers from the original page? 14 systems in the primary comparison
 (results for every scored configuration are included here), 99 real Japanese IR pages,
-1,410 validated questions.
+1,408 validated questions.
 
 Two of the fourteen systems are Ur AI's own product, Nebula, in its two deployment
 configurations: **Nebula Frontier** (frontier orchestration: a frontier VLM API,
@@ -24,29 +24,29 @@ Frontier VLM APIs are evaluated on **page-image inputs** (300-dpi renders): real
 workloads involve PDFs over 100 pages and multiple files at once, so per-page image
 conversion is the practical deployment mode. These systems carry the `_img` suffix in
 the data files. For reference, the same VLMs measured through **vendor PDF-file
-ingestion** carry the `_ir` suffix (e.g. GPT-5.6 Sol scores 94.6 via PDF ingestion vs
-94.0 on images); both conditions are fully included so the effect of the input path is
+ingestion** carry the `_ir` suffix (e.g. GPT-5.6 Sol scores 95.3 via PDF ingestion vs
+94.9 on images); both conditions are fully included so the effect of the input path is
 itself verifiable. OCR products (Azure DI, Mistral OCR, ...) use their native PDF
 ingestion — that is their deployment mode.
 
-## Headline results: the primary comparison (details and confidence intervals in the report, §4)
+## Headline results: the primary comparison (answer key of 2026-12, see below)
 
 | # | System | Overall | Text & tables | Charts |
 |---|--------|--------:|--------------:|-------:|
-| 1 | Fable 5 (VLM API, image input) §| 94.6 | 94.0 | 98.1 |
-| 2 | **Nebula Frontier (Ur AI orchestration)** ¹ | **94.4** | **94.3** | 94.7 |
-| 3 | GPT-5.6 Sol (VLM API, image input) | 94.0 | 93.4 | 97.1 |
-| 4 | Gemini 3.1 Pro (VLM API, image input) § | 93.7 | 93.1 | 97.1 |
-| 5 | Azure Document Intelligence | 88.2 | 91.5 | 69.1 |
-| 6 | **Nebula Sovereign (Ur AI, self-hosted, fine-tuned)** ¹ | 87.3 | 89.0 | 77.3 |
-| 7 | Reducto | 85.9 | 88.5 | 70.8 |
-| 8 | Qwen3-VL-32B (base) | 81.1 | 80.9 | 82.4 |
-| 9 | olmOCR | 78.8 | 84.3 | 46.4 |
-| 10 | Mistral OCR | 73.6 | 82.4 | 22.2 |
-| 11 | Marker | 69.7 | 78.6 | 17.6 |
-| 12 | Docling | 65.9 | 74.2 | 17.1 |
-| 13 | LlamaParse | 65.8 | 71.3 | 34.1 |
-| 14 | AWS Textract | 20.2 | 20.7 | 17.4 |
+| 1 | Fable 5 (VLM API, image input) §| 95.2 | 94.7 | 98.1 |
+| 2 | GPT-5.6 Sol (VLM API, image input) | 94.9 | 94.5 | 97.1 |
+| 3 | **Nebula Frontier (Ur AI orchestration)** ¹ | **94.9** | **94.9** | 94.7 |
+| 4 | Gemini 3.1 Pro (VLM API, image input) § | 94.4 | 93.9 | 97.1 |
+| 5 | Azure Document Intelligence | 88.7 | 92.1 | 69.1 |
+| 6 | **Nebula Sovereign (Ur AI, self-hosted, fine-tuned)** ¹ | 88.0 | 89.8 | 77.3 |
+| 7 | Reducto | 86.4 | 89.1 | 70.8 |
+| 8 | Qwen3-VL-32B (base) | 81.4 | 81.3 | 82.4 |
+| 9 | olmOCR | 79.3 | 84.9 | 46.4 |
+| 10 | Mistral OCR | 74.3 | 83.3 | 22.2 |
+| 11 | Marker | 70.2 | 79.2 | 17.6 |
+| 12 | Docling | 66.2 | 74.7 | 17.1 |
+| 13 | LlamaParse | 66.1 | 71.6 | 34.1 |
+| 14 | AWS Textract | 20.4 | 20.9 | 17.4 |
 
 ¹ Data files (see mapping below). § Gold-provenance family: the benchmark's gold answers
 were authored with Gemini 3.1 Pro (text & tables) and Fable 5 (charts) assistance, all
@@ -54,11 +54,39 @@ human-reviewed. Scores of those families are reported with this provenance discl
 (report §3); Fable 5's chart score is the chart-gold author's own and should be read as
 a reference ceiling.
 
-Statistical framing (report §4, paired per-page tests): Nebula Frontier vs Fable 5 is
--0.2 [-1.2, +0.8], vs GPT-5.6 Sol +0.4 [-0.8, +1.6], vs Gemini 3.1 Pro +0.7 [-0.6, +2.1]
-— all statistical ties; vs Azure DI +6.2 [+4.0, +8.5], significant. Nebula Sovereign vs
-Azure DI overall is -1.0 [-3.8, +1.8], a statistical tie. Fine-tuning effect (Sovereign
-vs base Qwen3-VL-32B): +6.2 [+2.1, +10.3] overall, +8.1 on text & tables.
+Rows are ordered by unrounded score (GPT-5.6 Sol 94.92, Nebula Frontier 94.89).
+Statistical framing (paired per-page cluster bootstrap, 95% intervals): Nebula Frontier
+vs Fable 5 is -0.3 [-1.3, +0.7], vs GPT-5.6 Sol 0.0 [-1.2, +1.1], vs Gemini 3.1 Pro
++0.5 [-0.8, +1.9] — all statistical ties; vs Azure DI +6.1 [+4.0, +8.6], significant.
+Nebula Sovereign vs Azure DI overall is -0.7 [-3.8, +2.0], a statistical tie.
+Fine-tuning effect (Sovereign vs base Qwen3-VL-32B): +6.6 [+2.6, +10.6] overall, +8.6 on
+text & tables.
+
+Overall = all 1,408 scored questions; Charts = the mapping questions on chart pages
+(207); Text & tables = the rest. `python scripts/headline_v3.py` recomputes this table
+and the intervals from the included per-question results.
+
+## Answer-key fix (2026-12)
+
+Page-by-page checks against the source pages found 50 questions whose gold answer
+disagreed with the page or whose wording allowed two answers. Each change is listed in
+`public_data/key_fix_2026-12.json` with the question, the old and new gold, and its kind:
+18 notation (e.g. the page prints △ where the gold wrote ▲), 10 arithmetic, 10 gold
+answers that were wrong, 3 that were incomplete, 6 questions with two readings printed
+on the page (the gold now gives both), and 3 flawed questions excluded. 42 of the 50
+were scored questions and 8 were in review; the scored set goes from 1,410 to 1,408.
+
+Only the gold changed. The questions, the conversions and the stored reader answers are
+as before. Every stored answer to the first 47 (all systems, both readers) was
+judged again by both judges with the same v3.1 rubric (`scripts/rejudge_key_fix.py`;
+old and new scores per answer in `experiments/v3/key_fix_2026-12_rejudge.jsonl`). The
+fourteen systems' overall scores rise by 0.2 to 0.9 points, and no paired comparison
+above changes between tie and significant. The technical report gives the numbers
+before this fix.
+
+Three of the 50 were added on 2026-12-24 (marked `added` in the JSON) and are not judged
+again yet. The scores above still use their old gold; the three questions together can
+move a system's overall score by at most 0.2 points.
 
 ## Data-file mapping (`experiments/v3/{reader}/{system}.jsonl`)
 
@@ -85,6 +113,7 @@ reader × judge grid is derivable by third parties.
 ```
 public_data/qa*/            questions + gold answers (validated; human-reviewed mapping sets)
 public_data/qa_v3_manifest.json   which questions are kept/excluded and why
+public_data/key_fix_2026-12.json  the 2026-12 answer-key changes
 public_data/tdnet_doc_manifest.json  the 99 source pages (securities code + page)
 experiments/v3/{reader}/{system}.jsonl   per-question answers + both judges' scores
 experiments/controls/       fairness audits (2 model families), contamination control,
@@ -96,8 +125,8 @@ scripts/                    the full evaluation harness
 
 ```bash
 pip install -r requirements.txt
-python scripts/analyze_v3.py          # recompute all tables + bootstrap CIs from the
-                                      # included per-question results
+python scripts/headline_v3.py         # the headline table and paired comparisons above
+python scripts/analyze_v3.py          # all reader x judge configs and question subsets
 ```
 
 ## Re-run the evaluation (your own API keys)
