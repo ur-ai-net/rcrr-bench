@@ -68,21 +68,25 @@ and the intervals from the included per-question results.
 
 ## Answer-key fix (2026-12)
 
-Page-by-page checks against the source pages found 47 questions whose gold answer
+Page-by-page checks against the source pages found 50 questions whose gold answer
 disagreed with the page or whose wording allowed two answers. Each change is listed in
 `public_data/key_fix_2026-12.json` with the question, the old and new gold, and its kind:
-18 notation (e.g. the page prints △ where the gold wrote ▲), 10 arithmetic, 8 gold
-answers that were wrong, 2 that were incomplete, 6 questions with two readings printed
-on the page (the gold now gives both), and 3 flawed questions excluded. 39 of the 47
+18 notation (e.g. the page prints △ where the gold wrote ▲), 10 arithmetic, 10 gold
+answers that were wrong, 3 that were incomplete, 6 questions with two readings printed
+on the page (the gold now gives both), and 3 flawed questions excluded. 42 of the 50
 were scored questions and 8 were in review; the scored set goes from 1,410 to 1,408.
 
 Only the gold changed. The questions, the conversions and the stored reader answers are
-as before. Every stored answer to a changed question (all systems, both readers) was
+as before. Every stored answer to the first 47 (all systems, both readers) was
 judged again by both judges with the same v3.1 rubric (`scripts/rejudge_key_fix.py`;
 old and new scores per answer in `experiments/v3/key_fix_2026-12_rejudge.jsonl`). The
 fourteen systems' overall scores rise by 0.2 to 0.9 points, and no paired comparison
 above changes between tie and significant. The technical report gives the numbers
 before this fix.
+
+Three of the 50 were added on 2026-12-24 (marked `added` in the JSON) and are not judged
+again yet. The scores above still use their old gold; the three questions together can
+move a system's overall score by at most 0.2 points.
 
 ## Data-file mapping (`experiments/v3/{reader}/{system}.jsonl`)
 
