@@ -197,6 +197,41 @@
    "tie": true
   }
  },
+ "mistral5flash_img": {
+  "label": "Mistral 5 Flash",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 95.0,
+   "overall_ci": [
+    93.8,
+    96.2
+   ],
+   "text_tables": 94.7,
+   "charts": 97.1,
+   "nebula_minus_system": 1.0,
+   "nebula_minus_system_ci": [
+    0.1,
+    1.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.3,
+   "overall_ci": [
+    92.9,
+    95.6
+   ],
+   "text_tables": 94.0,
+   "charts": 96.1,
+   "nebula_minus_system": 0.6,
+   "nebula_minus_system_ci": [
+    -0.4,
+    1.6
+   ],
+   "tie": true
+  }
+ },
  "nebula_staging_tuned_v6": {
   "label": "Nebula Frontier",
   "read": "Jul 2026",
@@ -547,6 +582,146 @@
    "tie": false
   }
  },
+ "mistral5nano_img": {
+  "label": "Mistral 5 Nano",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.1,
+   "overall_ci": [
+    92.8,
+    95.4
+   ],
+   "text_tables": 94.0,
+   "charts": 94.7,
+   "nebula_minus_system": 1.9,
+   "nebula_minus_system_ci": [
+    1.0,
+    2.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.8,
+   "overall_ci": [
+    92.4,
+    95.0
+   ],
+   "text_tables": 93.3,
+   "charts": 96.1,
+   "nebula_minus_system": 1.1,
+   "nebula_minus_system_ci": [
+    0.1,
+    2.2
+   ],
+   "tie": false
+  }
+ },
+ "reducto_r1_latest": {
+  "label": "Reducto r-1 latest",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 93.7,
+   "overall_ci": [
+    92.2,
+    95.1
+   ],
+   "text_tables": 93.6,
+   "charts": 94.4,
+   "nebula_minus_system": 2.3,
+   "nebula_minus_system_ci": [
+    1.2,
+    3.6
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.4,
+   "overall_ci": [
+    91.8,
+    94.8
+   ],
+   "text_tables": 92.8,
+   "charts": 96.6,
+   "nebula_minus_system": 1.5,
+   "nebula_minus_system_ci": [
+    0.2,
+    3.0
+   ],
+   "tie": false
+  }
+ },
+ "reducto_r1": {
+  "label": "Reducto r-1",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 93.5,
+   "overall_ci": [
+    92.0,
+    94.9
+   ],
+   "text_tables": 93.7,
+   "charts": 92.3,
+   "nebula_minus_system": 2.6,
+   "nebula_minus_system_ci": [
+    1.2,
+    4.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.3,
+   "overall_ci": [
+    91.9,
+    94.7
+   ],
+   "text_tables": 93.3,
+   "charts": 93.7,
+   "nebula_minus_system": 1.6,
+   "nebula_minus_system_ci": [
+    0.4,
+    2.7
+   ],
+   "tie": false
+  }
+ },
+ "llamaparse_agentic_plus": {
+  "label": "LlamaParse Agentic Plus",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 93.2,
+   "overall_ci": [
+    91.7,
+    94.6
+   ],
+   "text_tables": 93.1,
+   "charts": 93.7,
+   "nebula_minus_system": 2.8,
+   "nebula_minus_system_ci": [
+    1.5,
+    4.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.4,
+   "overall_ci": [
+    91.7,
+    94.8
+   ],
+   "text_tables": 93.0,
+   "charts": 95.2,
+   "nebula_minus_system": 1.5,
+   "nebula_minus_system_ci": [
+    0.4,
+    2.8
+   ],
+   "tie": false
+  }
+ },
  "mistral_ocr41_annot": {
   "label": "Mistral OCR 4.1, pictures described",
   "read": "Dec 2026",
@@ -578,6 +753,41 @@
    "nebula_minus_system_ci": [
     3.8,
     9.2
+   ],
+   "tie": false
+  }
+ },
+ "llamaparse_agentic": {
+  "label": "LlamaParse Agentic",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 89.3,
+   "overall_ci": [
+    86.9,
+    91.6
+   ],
+   "text_tables": 89.3,
+   "charts": 89.9,
+   "nebula_minus_system": 6.7,
+   "nebula_minus_system_ci": [
+    4.8,
+    8.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 88.1,
+   "overall_ci": [
+    85.3,
+    90.5
+   ],
+   "text_tables": 88.1,
+   "charts": 88.2,
+   "nebula_minus_system": 6.8,
+   "nebula_minus_system_ci": [
+    4.6,
+    9.5
    ],
    "tie": false
   }
@@ -683,6 +893,111 @@
    "nebula_minus_system_ci": [
     6.3,
     12.6
+   ],
+   "tie": false
+  }
+ },
+ "llamaparse_cost_effective": {
+  "label": "LlamaParse Cost-effective",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 86.7,
+   "overall_ci": [
+    83.6,
+    89.4
+   ],
+   "text_tables": 88.8,
+   "charts": 74.6,
+   "nebula_minus_system": 9.3,
+   "nebula_minus_system_ci": [
+    6.8,
+    12.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 84.8,
+   "overall_ci": [
+    81.5,
+    87.6
+   ],
+   "text_tables": 87.3,
+   "charts": 70.5,
+   "nebula_minus_system": 10.1,
+   "nebula_minus_system_ci": [
+    7.4,
+    13.3
+   ],
+   "tie": false
+  }
+ },
+ "reducto": {
+  "label": "Reducto",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 86.6,
+   "overall_ci": [
+    83.4,
+    89.5
+   ],
+   "text_tables": 89.3,
+   "charts": 70.8,
+   "nebula_minus_system": 9.5,
+   "nebula_minus_system_ci": [
+    6.7,
+    12.7
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 86.4,
+   "overall_ci": [
+    83.0,
+    89.5
+   ],
+   "text_tables": 89.6,
+   "charts": 68.4,
+   "nebula_minus_system": 8.5,
+   "nebula_minus_system_ci": [
+    5.4,
+    11.9
+   ],
+   "tie": false
+  }
+ },
+ "reducto_r1_mini": {
+  "label": "Reducto r-1 mini",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 86.5,
+   "overall_ci": [
+    83.3,
+    89.4
+   ],
+   "text_tables": 91.1,
+   "charts": 60.1,
+   "nebula_minus_system": 9.5,
+   "nebula_minus_system_ci": [
+    6.7,
+    12.8
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 85.3,
+   "overall_ci": [
+    81.6,
+    88.6
+   ],
+   "text_tables": 91.1,
+   "charts": 51.7,
+   "nebula_minus_system": 9.6,
+   "nebula_minus_system_ci": [
+    6.5,
+    13.1
    ],
    "tie": false
   }
@@ -827,6 +1142,41 @@
    "tie": false
   }
  },
+ "llamaparse_fast": {
+  "label": "LlamaParse Fast",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 84.1,
+   "overall_ci": [
+    80.9,
+    87.1
+   ],
+   "text_tables": 88.3,
+   "charts": 59.9,
+   "nebula_minus_system": 11.9,
+   "nebula_minus_system_ci": [
+    9.0,
+    15.2
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 84.6,
+   "overall_ci": [
+    81.3,
+    87.6
+   ],
+   "text_tables": 88.9,
+   "charts": 59.7,
+   "nebula_minus_system": 10.3,
+   "nebula_minus_system_ci": [
+    7.4,
+    13.6
+   ],
+   "tie": false
+  }
+ },
  "ministral14b_img": {
   "label": "Ministral 3 14B",
   "read": "Dec 2026",
@@ -858,6 +1208,41 @@
    "nebula_minus_system_ci": [
     12.4,
     19.1
+   ],
+   "tie": false
+  }
+ },
+ "reducto_r1_mini_latest": {
+  "label": "Reducto r-1 mini latest",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 82.6,
+   "overall_ci": [
+    78.4,
+    86.4
+   ],
+   "text_tables": 89.7,
+   "charts": 41.1,
+   "nebula_minus_system": 13.5,
+   "nebula_minus_system_ci": [
+    9.7,
+    17.7
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 80.2,
+   "overall_ci": [
+    75.4,
+    84.5
+   ],
+   "text_tables": 87.9,
+   "charts": 35.5,
+   "nebula_minus_system": 14.7,
+   "nebula_minus_system_ci": [
+    10.5,
+    19.4
    ],
    "tie": false
   }
@@ -1243,6 +1628,41 @@
    "nebula_minus_system_ci": [
     25.4,
     37.0
+   ],
+   "tie": false
+  }
+ },
+ "llamaparse": {
+  "label": "LlamaParse",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 66.2,
+   "overall_ci": [
+    61.2,
+    71.0
+   ],
+   "text_tables": 71.8,
+   "charts": 34.1,
+   "nebula_minus_system": 29.8,
+   "nebula_minus_system_ci": [
+    25.2,
+    34.8
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 61.0,
+   "overall_ci": [
+    55.7,
+    66.1
+   ],
+   "text_tables": 67.0,
+   "charts": 26.6,
+   "nebula_minus_system": 33.8,
+   "nebula_minus_system_ci": [
+    29.0,
+    38.9
    ],
    "tie": false
   }

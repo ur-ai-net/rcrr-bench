@@ -18,8 +18,8 @@ https://nebula.ur-ai.net) and **Nebula Sovereign** (fully self-hosted, fine-tune
 fine-tuned Qwen3-VL-32B served on customer-controlled GPUs). API documentation:
 https://ocr.ur-ai.net/docs.
 
-**New: the December 2026 round.** 25 systems on the same pages and questions, with twelve of
-July's beside them: [`RESULTS_2026-12.md`](RESULTS_2026-12.md). The rest of this README
+**New: the December 2026 round.** 35 systems on the same pages and questions, with July's
+fourteen beside them: [`RESULTS_2026-12.md`](RESULTS_2026-12.md). The rest of this README
 describes the July 2026 report.
 
 ## Input conditions

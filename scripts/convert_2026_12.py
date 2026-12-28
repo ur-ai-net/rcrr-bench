@@ -12,7 +12,8 @@ Not here: Nebula Frontier (production API at nebula.ur-ai.net, default settings)
 tools, which run on your own machine (versions and options in experiments/2026-12/systems.json).
 
 Keys from .env: OPENAI_API_KEY, GEMINI_API_KEY, ANTHROPIC_API_KEY, MISTRAL_API_KEY, AWS_KEY,
-AWS_SECRET, AZURE_CU_ENDPOINT, AZURE_CU_KEY, DOCAI_PROCESSOR, DOCAI_PROJECT, DOCAI_TOKEN.
+AWS_SECRET, AZURE_CU_ENDPOINT, AZURE_CU_KEY, DOCAI_PROCESSOR, DOCAI_PROJECT, DOCAI_TOKEN,
+LLAMA_CLOUD_API_KEY, REDUCTO_API_KEY.
 Usage: python convert_2026_12.py name[,name...]"""
 import base64, glob, json, os, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -142,6 +143,36 @@ def azure_cu(pdf, api_version="2025-11-01"):
     if j["status"] != "Succeeded": raise RuntimeError(str(j.get("error"))[:250])
     return "\n\n".join(c["markdown"] for c in j["result"]["contents"] if c.get("markdown"))
 
+def llamaparse_agentic_plus(pdf, tier="agentic_plus", version="2026-12-14"):
+    from llama_cloud import LlamaCloud
+    r = LlamaCloud(api_key=os.environ["LLAMA_CLOUD_API_KEY"]).parsing.parse(
+        tier=tier, version=version, upload_file=Path(pdf), disable_cache=True,
+        expand=["markdown"], timeout=900)
+    failed = [p.error for p in r.markdown.pages if not p.success]
+    if failed: raise RuntimeError(f"page failed: {failed}")
+    return "\n\n".join(p.markdown for p in r.markdown.pages)
+
+def llamaparse_agentic(pdf): return llamaparse_agentic_plus(pdf, "agentic", "2026-12-15")
+
+def llamaparse_cost_effective(pdf): return llamaparse_agentic_plus(pdf, "cost_effective", "2026-12-15")
+
+def llamaparse_fast(pdf): return llamaparse_agentic_plus(pdf, "fast", "2026-11-30")
+
+def reducto_r1(pdf, model="r-1"):
+    from reducto import Reducto
+    cli = Reducto(api_key=os.environ["REDUCTO_API_KEY"])
+    up = cli.upload(file=Path(pdf))
+    r = cli.parse.run(input=up.file_id, settings={"model": model}).result
+    if r.type != "full": raise RuntimeError(f"expected an inline result, got {r.type}")
+    return "\n\n".join(c.content for c in r.chunks if c.content)
+
+def reducto_r1_mini(pdf): return reducto_r1(pdf, "r-1-mini")
+
+# "latest" names move: ours were read on 24 Dec 2026.
+def reducto_r1_latest(pdf): return reducto_r1(pdf, "r-1-latest")
+
+def reducto_r1_mini_latest(pdf): return reducto_r1(pdf, "r-1-mini-latest")
+
 # ---- VLM APIs: (markdown, model that served it, input tokens, output tokens, problem) ----
 
 def call_openai(png, model, prompt=IR_PROMPT):
@@ -205,7 +236,10 @@ def call_mistral(png, model, prompt=IR_PROMPT):
 
 PRODUCTS = {"textract_2026_12": textract, "mistral_ocr41": mistral_ocr41, "mistral_ocr41_annot": mistral_ocr41_annot,
             "google_layout35": google_layout35, "google_layout38": google_layout38, "google_layout40": google_layout40,
-            "azure_cu": azure_cu}
+            "azure_cu": azure_cu, "llamaparse_agentic_plus": llamaparse_agentic_plus,
+            "llamaparse_agentic": llamaparse_agentic, "llamaparse_cost_effective": llamaparse_cost_effective,
+            "llamaparse_fast": llamaparse_fast, "reducto_r1": reducto_r1, "reducto_r1_mini": reducto_r1_mini,
+            "reducto_r1_latest": reducto_r1_latest, "reducto_r1_mini_latest": reducto_r1_mini_latest}
 VLMS = {
     "gpt61sol_img": (call_openai, "gpt-6.1-sol"), "gpt62sol_img": (call_openai, "gpt-6.2-sol"),
     "gpt63astra_img": (call_openai, "gpt-6.3-astra"),
@@ -215,6 +249,7 @@ VLMS = {
     "sonnet56_img": (call_anthropic, "claude-sonnet-5-6"),
     "mistrallarge4_img": (call_mistral, "mistral-large-4-0"), "mistralmedium35_img": (call_mistral, "mistral-medium-2604"),
     "mistralsmall4_img": (call_mistral, "mistral-small-2603"), "ministral14b_img": (call_mistral, "ministral-14b-2512"),
+    "mistral5flash_img": (call_mistral, "mistral-5-flash"), "mistral5nano_img": (call_mistral, "mistral-5-nano"),
 }
 
 def convert(name, pdf):
