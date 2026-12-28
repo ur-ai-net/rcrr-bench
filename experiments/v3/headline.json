@@ -1,0 +1,360 @@
+{
+ "setting": "gpt54mini reader x gemini35flash judge",
+ "pages": 99,
+ "questions": {
+  "azure_di": 1408,
+  "docling": 1408,
+  "fable5_img": 1408,
+  "fable5_ir": 1408,
+  "gemini31pro_img": 1408,
+  "gemini31pro_ir": 1408,
+  "gemini35flash_img": 1408,
+  "gemini35flash_ir": 1408,
+  "gpt52_img": 1408,
+  "gpt52_ir": 1408,
+  "gpt54mini_img": 1408,
+  "gpt54mini_ir": 1408,
+  "gpt55_img": 1408,
+  "gpt55_ir": 1408,
+  "gpt56sol_img": 1408,
+  "gpt56sol_ir": 1408,
+  "llamaparse": 1408,
+  "marker": 1408,
+  "mistral_ocr": 1408,
+  "nebula": 1408,
+  "nebula_cloud": 1408,
+  "nebula_staging_sol": 1408,
+  "nebula_staging_sol_wp": 1408,
+  "nebula_staging_tuned": 1408,
+  "nebula_staging_tuned_v6": 1408,
+  "olmocr": 1408,
+  "qwen32b_base": 1408,
+  "reducto": 1408,
+  "textract": 1408
+ },
+ "systems": {
+  "azure_di": {
+   "overall": 89.1,
+   "text_tables": 92.5,
+   "charts": 69.1,
+   "overall_ci": [
+    86.5,
+    91.4
+   ]
+  },
+  "docling": {
+   "overall": 66.5,
+   "text_tables": 75.0,
+   "charts": 17.1,
+   "overall_ci": [
+    60.9,
+    71.7
+   ]
+  },
+  "fable5_img": {
+   "overall": 95.2,
+   "text_tables": 94.7,
+   "charts": 98.1,
+   "overall_ci": [
+    94.0,
+    96.3
+   ]
+  },
+  "fable5_ir": {
+   "overall": 95.7,
+   "text_tables": 95.1,
+   "charts": 99.3,
+   "overall_ci": [
+    94.7,
+    96.7
+   ]
+  },
+  "gemini31pro_img": {
+   "overall": 94.5,
+   "text_tables": 94.0,
+   "charts": 97.1,
+   "overall_ci": [
+    93.1,
+    95.8
+   ]
+  },
+  "gemini31pro_ir": {
+   "overall": 94.4,
+   "text_tables": 94.1,
+   "charts": 95.7,
+   "overall_ci": [
+    93.2,
+    95.5
+   ]
+  },
+  "gemini35flash_img": {
+   "overall": 94.7,
+   "text_tables": 94.1,
+   "charts": 98.6,
+   "overall_ci": [
+    93.5,
+    95.9
+   ]
+  },
+  "gemini35flash_ir": {
+   "overall": 94.8,
+   "text_tables": 94.4,
+   "charts": 97.3,
+   "overall_ci": [
+    93.6,
+    96.0
+   ]
+  },
+  "gpt52_img": {
+   "overall": 93.3,
+   "text_tables": 94.2,
+   "charts": 88.2,
+   "overall_ci": [
+    91.7,
+    94.8
+   ]
+  },
+  "gpt52_ir": {
+   "overall": 88.5,
+   "text_tables": 91.3,
+   "charts": 72.2,
+   "overall_ci": [
+    85.3,
+    91.3
+   ]
+  },
+  "gpt54mini_img": {
+   "overall": 92.1,
+   "text_tables": 92.6,
+   "charts": 89.1,
+   "overall_ci": [
+    90.3,
+    93.7
+   ]
+  },
+  "gpt54mini_ir": {
+   "overall": 89.5,
+   "text_tables": 91.0,
+   "charts": 80.7,
+   "overall_ci": [
+    86.5,
+    92.0
+   ]
+  },
+  "gpt55_img": {
+   "overall": 94.5,
+   "text_tables": 94.0,
+   "charts": 97.6,
+   "overall_ci": [
+    93.2,
+    95.8
+   ]
+  },
+  "gpt55_ir": {
+   "overall": 92.9,
+   "text_tables": 93.5,
+   "charts": 89.6,
+   "overall_ci": [
+    90.9,
+    94.7
+   ]
+  },
+  "gpt56sol_img": {
+   "overall": 94.9,
+   "text_tables": 94.5,
+   "charts": 97.1,
+   "overall_ci": [
+    93.7,
+    96.0
+   ]
+  },
+  "gpt56sol_ir": {
+   "overall": 95.4,
+   "text_tables": 95.0,
+   "charts": 97.8,
+   "overall_ci": [
+    94.3,
+    96.4
+   ]
+  },
+  "llamaparse": {
+   "overall": 66.2,
+   "text_tables": 71.8,
+   "charts": 34.1,
+   "overall_ci": [
+    61.2,
+    71.0
+   ]
+  },
+  "marker": {
+   "overall": 70.3,
+   "text_tables": 79.4,
+   "charts": 17.6,
+   "overall_ci": [
+    64.5,
+    75.6
+   ]
+  },
+  "mistral_ocr": {
+   "overall": 74.3,
+   "text_tables": 83.2,
+   "charts": 22.2,
+   "overall_ci": [
+    68.7,
+    79.2
+   ]
+  },
+  "nebula": {
+   "overall": 88.1,
+   "text_tables": 90.0,
+   "charts": 77.3,
+   "overall_ci": [
+    85.1,
+    90.7
+   ]
+  },
+  "nebula_cloud": {
+   "overall": 93.6,
+   "text_tables": 94.1,
+   "charts": 90.8,
+   "overall_ci": [
+    92.2,
+    95.0
+   ]
+  },
+  "nebula_staging_sol": {
+   "overall": 93.1,
+   "text_tables": 93.0,
+   "charts": 93.5,
+   "overall_ci": [
+    91.4,
+    94.7
+   ]
+  },
+  "nebula_staging_sol_wp": {
+   "overall": 94.4,
+   "text_tables": 94.5,
+   "charts": 93.2,
+   "overall_ci": [
+    92.8,
+    95.7
+   ]
+  },
+  "nebula_staging_tuned": {
+   "overall": 94.5,
+   "text_tables": 94.6,
+   "charts": 94.2,
+   "overall_ci": [
+    93.3,
+    95.7
+   ]
+  },
+  "nebula_staging_tuned_v6": {
+   "overall": 95.0,
+   "text_tables": 95.0,
+   "charts": 94.7,
+   "overall_ci": [
+    93.8,
+    96.1
+   ]
+  },
+  "olmocr": {
+   "overall": 79.4,
+   "text_tables": 85.1,
+   "charts": 46.4,
+   "overall_ci": [
+    75.8,
+    82.8
+   ]
+  },
+  "qwen32b_base": {
+   "overall": 81.5,
+   "text_tables": 81.4,
+   "charts": 82.4,
+   "overall_ci": [
+    77.8,
+    84.9
+   ]
+  },
+  "reducto": {
+   "overall": 86.6,
+   "text_tables": 89.3,
+   "charts": 70.8,
+   "overall_ci": [
+    83.4,
+    89.5
+   ]
+  },
+  "textract": {
+   "overall": 20.5,
+   "text_tables": 21.0,
+   "charts": 17.4,
+   "overall_ci": [
+    17.4,
+    23.7
+   ]
+  }
+ },
+ "paired": {
+  "nebula_staging_tuned_v6 - fable5_img (all)": [
+   -0.2,
+   -1.2,
+   0.8
+  ],
+  "nebula_staging_tuned_v6 - fable5_img (text)": [
+   0.4,
+   -0.6,
+   1.4
+  ],
+  "nebula_staging_tuned_v6 - gpt56sol_img (all)": [
+   0.1,
+   -1.1,
+   1.2
+  ],
+  "nebula_staging_tuned_v6 - gpt56sol_img (text)": [
+   0.5,
+   -0.7,
+   1.6
+  ],
+  "nebula_staging_tuned_v6 - gemini31pro_img (all)": [
+   0.5,
+   -0.8,
+   1.9
+  ],
+  "nebula_staging_tuned_v6 - gemini31pro_img (text)": [
+   1.0,
+   -0.3,
+   2.6
+  ],
+  "nebula_staging_tuned_v6 - azure_di (all)": [
+   5.9,
+   3.7,
+   8.4
+  ],
+  "nebula_staging_tuned_v6 - azure_di (text)": [
+   2.5,
+   0.9,
+   4.2
+  ],
+  "nebula - azure_di (all)": [
+   -1.0,
+   -4.0,
+   1.8
+  ],
+  "nebula - azure_di (text)": [
+   -2.6,
+   -5.5,
+   -0.1
+  ],
+  "nebula - qwen32b_base (all)": [
+   6.6,
+   2.6,
+   10.6
+  ],
+  "nebula - qwen32b_base (text)": [
+   8.6,
+   4.4,
+   12.9
+  ]
+ }
+}

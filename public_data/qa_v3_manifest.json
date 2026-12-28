@@ -2,21 +2,22 @@
  "summary": {
   "total": 1240,
   "by_status": {
-   "kept": 1053,
-   "review": 70,
-   "excluded": 117
+   "kept": 1051,
+   "review": 69,
+   "excluded": 120
   },
   "excluded_by_reason": {
    "audit_v3:both_impossible": 2,
    "legacy_audit:gold_wrong": 21,
    "legacy_audit:not_on_page": 4,
+   "key_fix_2026_12:flawed_question": 3,
    "self_contained": 73,
    "legacy_audit:chart_geometry": 20,
    "legacy_audit:ambiguous": 1
   },
   "kept_by_cell": {
    "jp_table": 664,
-   "jp_chart": 389
+   "jp_chart": 387
   },
   "review_task_ids": [
    "tdnet_1365_de903540_p005_q15",
@@ -45,7 +46,6 @@
    "tdnet_3296_723e32fa_p060_q13",
    "tdnet_3296_723e32fa_p060_q16",
    "tdnet_3296_723e32fa_p063_q08",
-   "tdnet_3296_723e32fa_p065_q05",
    "tdnet_3296_723e32fa_p065_q16",
    "tdnet_3470_f4aa6ed2_p014_q06",
    "tdnet_3470_f4aa6ed2_p029_q09",
@@ -2711,9 +2711,9 @@
    "level": "L1"
   },
   "tdnet_3296_723e32fa_p065_q05": {
-   "status": "review",
+   "status": "excluded",
    "reasons": [
-    "audit_v3:split_verdict"
+    "key_fix_2026_12:flawed_question"
    ],
    "cell": "jp_table",
    "level": "L1"
@@ -4777,8 +4777,10 @@
    "level": "L1"
   },
   "tdnet_146A_dc6ce612_p004_q02": {
-   "status": "kept",
-   "reasons": [],
+   "status": "excluded",
+   "reasons": [
+    "key_fix_2026_12:flawed_question"
+   ],
    "cell": "jp_chart",
    "level": "L1"
   },
@@ -4941,8 +4943,10 @@
    "level": "L3"
   },
   "tdnet_146A_dc6ce612_p011_q08": {
-   "status": "kept",
-   "reasons": [],
+   "status": "excluded",
+   "reasons": [
+    "key_fix_2026_12:flawed_question"
+   ],
    "cell": "jp_chart",
    "level": "L3"
   },
