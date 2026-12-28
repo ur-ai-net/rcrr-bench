@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The December 2026 round next to twelve of July's systems, answer key of 2026-12.
+"""The December 2026 round next to July's systems, answer key of 2026-12.
 
 Both cross-family settings, on the 1,408 scored questions:
   published = GPT-5.4-mini reader x Gemini 3.5 Flash judge
@@ -16,9 +16,9 @@ B = int(sys.argv[1]) if len(sys.argv) > 1 else 10000
 SETTINGS = {"published": ("gpt54mini", "gemini35flash"), "second": ("gemini35flash", "gpt54mini")}
 NEBULA = "nebula_prod_2026_12"
 JULY = {"fable5_img": "Fable 5", "nebula_staging_tuned_v6": "Nebula Frontier", "gpt56sol_img": "GPT-5.6 Sol",
-        "gemini31pro_img": "Gemini 3.1 Pro", "azure_di": "Azure Document Intelligence", "nebula": "Nebula Sovereign",
+        "gemini31pro_img": "Gemini 3.1 Pro", "azure_di": "Azure Document Intelligence", "reducto": "Reducto", "nebula": "Nebula Sovereign",
         "qwen32b_base": "Qwen3-VL-32B (base)", "olmocr": "olmOCR", "mistral_ocr": "Mistral OCR",
-        "marker": "Marker", "docling": "Docling", "textract": "AWS Textract"}   # Reducto, LlamaParse: see RESULTS_2026-12.md
+        "marker": "Marker", "docling": "Docling", "llamaparse": "LlamaParse", "textract": "AWS Textract"}
 GOLD_FAMILY = {"fable5_img", "gemini31pro_img"}
 
 systems = {n: {"label": l, "read": "Jul 2026", "gold_author_family": n in GOLD_FAMILY, "dir": V3}
