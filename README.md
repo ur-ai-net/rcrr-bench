@@ -11,12 +11,16 @@ that a human answers from the original page? 14 systems in the primary compariso
 1,408 validated questions.
 
 Two of the fourteen systems are Ur AI's own product, Nebula, in its two deployment
-configurations: **Nebula Frontier** (frontier orchestration: a frontier VLM API,
-currently the GPT-5.6 generation, inside Ur AI's conversion pipeline with whole-page
+configurations: **Nebula Frontier** (frontier orchestration: a frontier VLM API, in
+this July run the GPT-5.6 generation, inside Ur AI's conversion pipeline with whole-page
 conversion and PDF text-layer fusion; live at
 https://nebula.ur-ai.net) and **Nebula Sovereign** (fully self-hosted, fine-tuned: a
 fine-tuned Qwen3-VL-32B served on customer-controlled GPUs). API documentation:
 https://ocr.ur-ai.net/docs.
+
+**New: the December 2026 round.** 25 systems on the same pages and questions, with twelve of
+July's beside them: [`RESULTS_2026-12.md`](RESULTS_2026-12.md). The rest of this README
+describes the July 2026 report.
 
 ## Input conditions
 
@@ -115,6 +119,7 @@ public_data/tdnet_doc_manifest.json  the 99 source pages (securities code + page
 experiments/v3/{reader}/{system}.jsonl   per-question answers + both judges' scores
 experiments/controls/       fairness audits (2 model families), contamination control,
                             judge-calibration pilot
+experiments/2026-12/        the December 2026 round: answers, scores, versions, results
 scripts/                    the full evaluation harness
 ```
 
@@ -124,6 +129,7 @@ scripts/                    the full evaluation harness
 pip install -r requirements.txt
 python scripts/headline_v3.py         # the headline table and paired comparisons above
 python scripts/analyze_v3.py          # all reader x judge configs and question subsets
+python scripts/results_2026_12.py     # the December 2026 round (RESULTS_2026-12.md)
 ```
 
 ## Re-run the evaluation (your own API keys)
@@ -134,6 +140,7 @@ produce `parser_outputs/<name>/<doc_id>.md` for the 99 pages and run the harness
 auto-discovered. `scripts/reocr_irprompt_vlm_images.py` reproduces the image-input VLM
 conversions (`ANTHROPIC_API_KEY` additionally required for Fable 5);
 `scripts/reocr_irprompt_vlm.py` reproduces the PDF-ingestion condition.
+`scripts/convert_2026_12.py` has the calls of the December 2026 round.
 
 ## Source documents
 

@@ -1,0 +1,177 @@
+[
+ {
+  "name": "nebula_prod_2026_12",
+  "label": "Nebula Frontier",
+  "kind": "ur_ai",
+  "version": "production API (nebula.ur-ai.net), default settings, read 24 Dec 2026",
+  "gold_author_family": false
+ },
+ {
+  "name": "gpt61sol_img",
+  "label": "GPT-6.1 Sol",
+  "kind": "vlm_api",
+  "version": "gpt-6.1-sol",
+  "gold_author_family": false
+ },
+ {
+  "name": "gpt62sol_img",
+  "label": "GPT-6.2 Sol",
+  "kind": "vlm_api",
+  "version": "gpt-6.2-sol",
+  "gold_author_family": false
+ },
+ {
+  "name": "gpt63astra_img",
+  "label": "GPT-6.3 Astra",
+  "kind": "vlm_api",
+  "version": "gpt-6.3-astra",
+  "gold_author_family": false
+ },
+ {
+  "name": "mistrallarge4_img",
+  "label": "Mistral Large 4",
+  "kind": "vlm_api",
+  "version": "mistral-large-4-0",
+  "gold_author_family": false
+ },
+ {
+  "name": "gemini4carbon_img",
+  "label": "Gemini 4 Carbon",
+  "kind": "vlm_api",
+  "version": "gemini-4-carbon",
+  "gold_author_family": true
+ },
+ {
+  "name": "gemini4neon_img",
+  "label": "Gemini 4 Neon",
+  "kind": "vlm_api",
+  "version": "gemini-4-neon",
+  "gold_author_family": true
+ },
+ {
+  "name": "gemini38flash_img",
+  "label": "Gemini 3.8 Flash",
+  "kind": "vlm_api",
+  "version": "gemini-3.8-flash",
+  "gold_author_family": true
+ },
+ {
+  "name": "fable52_img",
+  "label": "Claude Fable 5.2",
+  "kind": "vlm_api",
+  "version": "claude-fable-5-2",
+  "gold_author_family": true
+ },
+ {
+  "name": "opus56_img",
+  "label": "Claude Opus 5.6",
+  "kind": "vlm_api",
+  "version": "claude-opus-5-6",
+  "gold_author_family": true
+ },
+ {
+  "name": "sonnet56_img",
+  "label": "Claude Sonnet 5.6",
+  "kind": "vlm_api",
+  "version": "claude-sonnet-5-6",
+  "gold_author_family": true
+ },
+ {
+  "name": "mistral_ocr41",
+  "label": "Mistral OCR 4.1",
+  "kind": "document_product",
+  "version": "mistral-ocr-4-1",
+  "gold_author_family": false
+ },
+ {
+  "name": "mistral_ocr41_annot",
+  "label": "Mistral OCR 4.1, pictures described",
+  "kind": "document_product",
+  "version": "mistral-ocr-4-1, bbox_annotation_format on",
+  "gold_author_family": false
+ },
+ {
+  "name": "google_layout35",
+  "label": "Google Layout Parser 3.5",
+  "kind": "document_product",
+  "version": "pretrained-layout-parser-v3.5-2026-07-09, image and table annotation on",
+  "gold_author_family": false
+ },
+ {
+  "name": "google_layout40",
+  "label": "Google Layout Parser 4.0",
+  "kind": "document_product",
+  "version": "pretrained-layout-parser-v4.0-argon-2026-12-08, image and table annotation on",
+  "gold_author_family": false
+ },
+ {
+  "name": "azure_cu",
+  "label": "Azure Content Understanding",
+  "kind": "document_product",
+  "version": "prebuilt-documentSearch, API 2025-11-01, completion model gpt-6.1-sol",
+  "gold_author_family": false
+ },
+ {
+  "name": "docling_2_159",
+  "label": "Docling 2.159",
+  "kind": "open_source",
+  "version": "docling 2.159.2, default pipeline, Apple M4 Pro",
+  "gold_author_family": false
+ },
+ {
+  "name": "marker_2_2",
+  "label": "Marker 2.2",
+  "kind": "open_source",
+  "version": "marker-pdf 2.2.1, mode balanced",
+  "gold_author_family": false
+ },
+ {
+  "name": "textract_2026_12",
+  "label": "AWS Textract",
+  "kind": "document_product",
+  "version": "AnalyzeDocument, TABLES, us-east-1, read 24 Dec 2026 (no version name)",
+  "gold_author_family": false
+ },
+ {
+  "name": "google_layout38",
+  "label": "Google Layout Parser 3.8",
+  "kind": "document_product",
+  "version": "pretrained-layout-parser-v3.8-2026-10-23, image and table annotation on (release candidate)",
+  "gold_author_family": false
+ },
+ {
+  "name": "mistralmedium35_img",
+  "label": "Mistral Medium 3.5",
+  "kind": "vlm_api",
+  "version": "mistral-medium-2604",
+  "gold_author_family": false
+ },
+ {
+  "name": "mistralsmall4_img",
+  "label": "Mistral Small 4",
+  "kind": "vlm_api",
+  "version": "mistral-small-2603",
+  "gold_author_family": false
+ },
+ {
+  "name": "ministral14b_img",
+  "label": "Ministral 3 14B",
+  "kind": "vlm_api",
+  "version": "ministral-14b-2512",
+  "gold_author_family": false
+ },
+ {
+  "name": "mineru_4",
+  "label": "MinerU 4.5",
+  "kind": "open_source",
+  "version": "mineru 4.5.0, tier advanced, llama.cpp, Apple M4 Pro",
+  "gold_author_family": false
+ },
+ {
+  "name": "paddleocr_vl_1_8",
+  "label": "PaddleOCR-VL 1.8",
+  "kind": "open_source",
+  "version": "paddleocr 3.8.0, pipeline v1.8, chart recognition on, mlx-vlm 0.8.6, Apple M4 Pro",
+  "gold_author_family": false
+ }
+]

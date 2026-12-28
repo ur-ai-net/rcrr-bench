@@ -1,0 +1,1285 @@
+{
+ "nebula_prod_2026_12": {
+  "label": "Nebula Frontier",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 96.1,
+   "overall_ci": [
+    95.1,
+    97.0
+   ],
+   "text_tables": 95.6,
+   "charts": 98.8
+  },
+  "second": {
+   "overall": 94.9,
+   "overall_ci": [
+    93.8,
+    95.9
+   ],
+   "text_tables": 94.6,
+   "charts": 96.6
+  }
+ },
+ "opus56_img": {
+  "label": "Claude Opus 5.6",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 95.7,
+   "overall_ci": [
+    94.6,
+    96.8
+   ],
+   "text_tables": 95.2,
+   "charts": 99.0,
+   "nebula_minus_system": 0.3,
+   "nebula_minus_system_ci": [
+    -0.5,
+    1.2
+   ],
+   "tie": true
+  },
+  "second": {
+   "overall": 94.7,
+   "overall_ci": [
+    93.5,
+    95.8
+   ],
+   "text_tables": 94.1,
+   "charts": 97.8,
+   "nebula_minus_system": 0.2,
+   "nebula_minus_system_ci": [
+    -0.7,
+    1.1
+   ],
+   "tie": true
+  }
+ },
+ "sonnet56_img": {
+  "label": "Claude Sonnet 5.6",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 95.3,
+   "overall_ci": [
+    94.3,
+    96.4
+   ],
+   "text_tables": 94.7,
+   "charts": 99.3,
+   "nebula_minus_system": 0.7,
+   "nebula_minus_system_ci": [
+    -0.1,
+    1.5
+   ],
+   "tie": true
+  },
+  "second": {
+   "overall": 94.5,
+   "overall_ci": [
+    93.3,
+    95.7
+   ],
+   "text_tables": 94.0,
+   "charts": 97.6,
+   "nebula_minus_system": 0.4,
+   "nebula_minus_system_ci": [
+    -0.5,
+    1.3
+   ],
+   "tie": true
+  }
+ },
+ "gpt61sol_img": {
+  "label": "GPT-6.1 Sol",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 95.2,
+   "overall_ci": [
+    93.9,
+    96.4
+   ],
+   "text_tables": 95.1,
+   "charts": 95.9,
+   "nebula_minus_system": 0.9,
+   "nebula_minus_system_ci": [
+    0.0,
+    1.8
+   ],
+   "tie": true
+  },
+  "second": {
+   "overall": 94.3,
+   "overall_ci": [
+    93.0,
+    95.5
+   ],
+   "text_tables": 94.1,
+   "charts": 95.2,
+   "nebula_minus_system": 0.6,
+   "nebula_minus_system_ci": [
+    -0.3,
+    1.5
+   ],
+   "tie": true
+  }
+ },
+ "fable5_img": {
+  "label": "Fable 5",
+  "read": "Jul 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 95.2,
+   "overall_ci": [
+    94.0,
+    96.3
+   ],
+   "text_tables": 94.7,
+   "charts": 98.1,
+   "nebula_minus_system": 0.9,
+   "nebula_minus_system_ci": [
+    0.1,
+    1.7
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.4,
+   "overall_ci": [
+    93.2,
+    95.5
+   ],
+   "text_tables": 93.5,
+   "charts": 99.5,
+   "nebula_minus_system": 0.5,
+   "nebula_minus_system_ci": [
+    -0.4,
+    1.3
+   ],
+   "tie": true
+  }
+ },
+ "gemini4carbon_img": {
+  "label": "Gemini 4 Carbon",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 95.1,
+   "overall_ci": [
+    93.9,
+    96.1
+   ],
+   "text_tables": 94.5,
+   "charts": 98.1,
+   "nebula_minus_system": 1.0,
+   "nebula_minus_system_ci": [
+    0.1,
+    2.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.6,
+   "overall_ci": [
+    93.4,
+    95.7
+   ],
+   "text_tables": 93.7,
+   "charts": 99.5,
+   "nebula_minus_system": 0.3,
+   "nebula_minus_system_ci": [
+    -0.5,
+    1.2
+   ],
+   "tie": true
+  }
+ },
+ "nebula_staging_tuned_v6": {
+  "label": "Nebula Frontier",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 95.0,
+   "overall_ci": [
+    93.8,
+    96.1
+   ],
+   "text_tables": 95.0,
+   "charts": 94.7,
+   "nebula_minus_system": 1.1,
+   "nebula_minus_system_ci": [
+    0.1,
+    2.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.2,
+   "overall_ci": [
+    92.9,
+    95.5
+   ],
+   "text_tables": 94.1,
+   "charts": 94.9,
+   "nebula_minus_system": 0.6,
+   "nebula_minus_system_ci": [
+    -0.4,
+    1.7
+   ],
+   "tie": true
+  }
+ },
+ "fable52_img": {
+  "label": "Claude Fable 5.2",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 95.0,
+   "overall_ci": [
+    93.8,
+    96.2
+   ],
+   "text_tables": 94.3,
+   "charts": 99.0,
+   "nebula_minus_system": 1.1,
+   "nebula_minus_system_ci": [
+    0.1,
+    2.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.9,
+   "overall_ci": [
+    92.7,
+    95.1
+   ],
+   "text_tables": 93.3,
+   "charts": 97.6,
+   "nebula_minus_system": 1.0,
+   "nebula_minus_system_ci": [
+    0.1,
+    1.8
+   ],
+   "tie": false
+  }
+ },
+ "gpt56sol_img": {
+  "label": "GPT-5.6 Sol",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.9,
+   "overall_ci": [
+    93.7,
+    96.0
+   ],
+   "text_tables": 94.5,
+   "charts": 97.1,
+   "nebula_minus_system": 1.1,
+   "nebula_minus_system_ci": [
+    0.2,
+    2.2
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 93.6,
+   "overall_ci": [
+    92.2,
+    95.0
+   ],
+   "text_tables": 93.1,
+   "charts": 96.6,
+   "nebula_minus_system": 1.3,
+   "nebula_minus_system_ci": [
+    0.2,
+    2.4
+   ],
+   "tie": false
+  }
+ },
+ "gpt63astra_img": {
+  "label": "GPT-6.3 Astra",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.9,
+   "overall_ci": [
+    93.8,
+    96.0
+   ],
+   "text_tables": 94.3,
+   "charts": 98.3,
+   "nebula_minus_system": 1.2,
+   "nebula_minus_system_ci": [
+    0.2,
+    2.1
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.8,
+   "overall_ci": [
+    93.7,
+    95.9
+   ],
+   "text_tables": 94.4,
+   "charts": 97.3,
+   "nebula_minus_system": 0.1,
+   "nebula_minus_system_ci": [
+    -0.6,
+    0.7
+   ],
+   "tie": true
+  }
+ },
+ "gemini38flash_img": {
+  "label": "Gemini 3.8 Flash",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 94.9,
+   "overall_ci": [
+    93.6,
+    96.0
+   ],
+   "text_tables": 94.4,
+   "charts": 97.3,
+   "nebula_minus_system": 1.2,
+   "nebula_minus_system_ci": [
+    0.3,
+    2.1
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.4,
+   "overall_ci": [
+    93.1,
+    95.7
+   ],
+   "text_tables": 93.6,
+   "charts": 99.0,
+   "nebula_minus_system": 0.5,
+   "nebula_minus_system_ci": [
+    -0.6,
+    1.5
+   ],
+   "tie": true
+  }
+ },
+ "gpt62sol_img": {
+  "label": "GPT-6.2 Sol",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.8,
+   "overall_ci": [
+    93.6,
+    96.0
+   ],
+   "text_tables": 94.1,
+   "charts": 99.0,
+   "nebula_minus_system": 1.2,
+   "nebula_minus_system_ci": [
+    0.3,
+    2.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.1,
+   "overall_ci": [
+    92.8,
+    95.3
+   ],
+   "text_tables": 93.6,
+   "charts": 96.6,
+   "nebula_minus_system": 0.8,
+   "nebula_minus_system_ci": [
+    0.0,
+    1.7
+   ],
+   "tie": true
+  }
+ },
+ "gemini4neon_img": {
+  "label": "Gemini 4 Neon",
+  "read": "Dec 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 94.6,
+   "overall_ci": [
+    93.3,
+    95.8
+   ],
+   "text_tables": 93.8,
+   "charts": 98.8,
+   "nebula_minus_system": 1.5,
+   "nebula_minus_system_ci": [
+    0.6,
+    2.4
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.6,
+   "overall_ci": [
+    93.3,
+    95.8
+   ],
+   "text_tables": 93.9,
+   "charts": 98.6,
+   "nebula_minus_system": 0.3,
+   "nebula_minus_system_ci": [
+    -0.5,
+    1.1
+   ],
+   "tie": true
+  }
+ },
+ "gemini31pro_img": {
+  "label": "Gemini 3.1 Pro",
+  "read": "Jul 2026",
+  "gold_author_family": true,
+  "published": {
+   "overall": 94.5,
+   "overall_ci": [
+    93.1,
+    95.8
+   ],
+   "text_tables": 94.0,
+   "charts": 97.1,
+   "nebula_minus_system": 1.6,
+   "nebula_minus_system_ci": [
+    0.4,
+    2.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 94.2,
+   "overall_ci": [
+    92.6,
+    95.7
+   ],
+   "text_tables": 93.8,
+   "charts": 97.1,
+   "nebula_minus_system": 0.6,
+   "nebula_minus_system_ci": [
+    -0.6,
+    2.2
+   ],
+   "tie": true
+  }
+ },
+ "azure_cu": {
+  "label": "Azure Content Understanding",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.5,
+   "overall_ci": [
+    93.1,
+    95.7
+   ],
+   "text_tables": 94.0,
+   "charts": 97.1,
+   "nebula_minus_system": 1.6,
+   "nebula_minus_system_ci": [
+    0.4,
+    2.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 95.8,
+   "overall_ci": [
+    94.7,
+    96.9
+   ],
+   "text_tables": 95.5,
+   "charts": 97.8,
+   "nebula_minus_system": -0.9,
+   "nebula_minus_system_ci": [
+    -1.7,
+    -0.2
+   ],
+   "tie": false
+  }
+ },
+ "mistrallarge4_img": {
+  "label": "Mistral Large 4",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 94.3,
+   "overall_ci": [
+    92.7,
+    95.8
+   ],
+   "text_tables": 93.5,
+   "charts": 98.8,
+   "nebula_minus_system": 1.8,
+   "nebula_minus_system_ci": [
+    0.7,
+    2.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 92.6,
+   "overall_ci": [
+    90.8,
+    94.3
+   ],
+   "text_tables": 92.1,
+   "charts": 95.2,
+   "nebula_minus_system": 2.3,
+   "nebula_minus_system_ci": [
+    0.8,
+    3.9
+   ],
+   "tie": false
+  }
+ },
+ "mistral_ocr41_annot": {
+  "label": "Mistral OCR 4.1, pictures described",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 89.4,
+   "overall_ci": [
+    86.9,
+    91.7
+   ],
+   "text_tables": 91.6,
+   "charts": 76.3,
+   "nebula_minus_system": 6.7,
+   "nebula_minus_system_ci": [
+    4.4,
+    9.1
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 88.6,
+   "overall_ci": [
+    85.5,
+    91.3
+   ],
+   "text_tables": 91.4,
+   "charts": 72.2,
+   "nebula_minus_system": 6.3,
+   "nebula_minus_system_ci": [
+    3.8,
+    9.2
+   ],
+   "tie": false
+  }
+ },
+ "google_layout35": {
+  "label": "Google Layout Parser 3.5",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 89.2,
+   "overall_ci": [
+    86.5,
+    91.7
+   ],
+   "text_tables": 91.1,
+   "charts": 78.5,
+   "nebula_minus_system": 6.8,
+   "nebula_minus_system_ci": [
+    4.4,
+    9.6
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 90.3,
+   "overall_ci": [
+    87.2,
+    92.8
+   ],
+   "text_tables": 92.8,
+   "charts": 75.4,
+   "nebula_minus_system": 4.6,
+   "nebula_minus_system_ci": [
+    2.1,
+    7.6
+   ],
+   "tie": false
+  }
+ },
+ "azure_di": {
+  "label": "Azure Document Intelligence",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 89.1,
+   "overall_ci": [
+    86.5,
+    91.4
+   ],
+   "text_tables": 92.5,
+   "charts": 69.1,
+   "nebula_minus_system": 7.0,
+   "nebula_minus_system_ci": [
+    4.6,
+    9.6
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 88.2,
+   "overall_ci": [
+    85.5,
+    90.7
+   ],
+   "text_tables": 91.7,
+   "charts": 68.1,
+   "nebula_minus_system": 6.7,
+   "nebula_minus_system_ci": [
+    4.4,
+    9.3
+   ],
+   "tie": false
+  }
+ },
+ "nebula": {
+  "label": "Nebula Sovereign",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 88.1,
+   "overall_ci": [
+    85.1,
+    90.7
+   ],
+   "text_tables": 90.0,
+   "charts": 77.3,
+   "nebula_minus_system": 8.0,
+   "nebula_minus_system_ci": [
+    5.4,
+    10.9
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 85.7,
+   "overall_ci": [
+    82.0,
+    88.8
+   ],
+   "text_tables": 88.8,
+   "charts": 67.4,
+   "nebula_minus_system": 9.2,
+   "nebula_minus_system_ci": [
+    6.3,
+    12.6
+   ],
+   "tie": false
+  }
+ },
+ "textract_2026_12": {
+  "label": "AWS Textract",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 84.8,
+   "overall_ci": [
+    81.9,
+    87.5
+   ],
+   "text_tables": 88.3,
+   "charts": 64.0,
+   "nebula_minus_system": 11.3,
+   "nebula_minus_system_ci": [
+    8.7,
+    14.1
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 86.6,
+   "overall_ci": [
+    83.8,
+    89.2
+   ],
+   "text_tables": 89.8,
+   "charts": 67.9,
+   "nebula_minus_system": 8.3,
+   "nebula_minus_system_ci": [
+    5.8,
+    10.9
+   ],
+   "tie": false
+  }
+ },
+ "google_layout40": {
+  "label": "Google Layout Parser 4.0",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 84.4,
+   "overall_ci": [
+    79.8,
+    88.4
+   ],
+   "text_tables": 87.4,
+   "charts": 66.7,
+   "nebula_minus_system": 11.7,
+   "nebula_minus_system_ci": [
+    7.6,
+    16.4
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 84.9,
+   "overall_ci": [
+    79.9,
+    89.1
+   ],
+   "text_tables": 88.6,
+   "charts": 63.5,
+   "nebula_minus_system": 10.0,
+   "nebula_minus_system_ci": [
+    5.9,
+    14.8
+   ],
+   "tie": false
+  }
+ },
+ "mineru_4": {
+  "label": "MinerU 4.5",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 84.3,
+   "overall_ci": [
+    80.7,
+    87.7
+   ],
+   "text_tables": 87.7,
+   "charts": 65.0,
+   "nebula_minus_system": 11.7,
+   "nebula_minus_system_ci": [
+    8.4,
+    15.4
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 82.4,
+   "overall_ci": [
+    78.2,
+    86.2
+   ],
+   "text_tables": 86.4,
+   "charts": 59.2,
+   "nebula_minus_system": 12.5,
+   "nebula_minus_system_ci": [
+    8.9,
+    16.5
+   ],
+   "tie": false
+  }
+ },
+ "google_layout38": {
+  "label": "Google Layout Parser 3.8",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 84.2,
+   "overall_ci": [
+    79.9,
+    87.9
+   ],
+   "text_tables": 87.3,
+   "charts": 65.9,
+   "nebula_minus_system": 11.9,
+   "nebula_minus_system_ci": [
+    8.1,
+    16.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 84.9,
+   "overall_ci": [
+    80.3,
+    88.8
+   ],
+   "text_tables": 88.9,
+   "charts": 61.6,
+   "nebula_minus_system": 10.0,
+   "nebula_minus_system_ci": [
+    6.1,
+    14.5
+   ],
+   "tie": false
+  }
+ },
+ "ministral14b_img": {
+  "label": "Ministral 3 14B",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 83.2,
+   "overall_ci": [
+    80.0,
+    86.2
+   ],
+   "text_tables": 85.6,
+   "charts": 69.3,
+   "nebula_minus_system": 12.9,
+   "nebula_minus_system_ci": [
+    10.0,
+    16.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 79.3,
+   "overall_ci": [
+    75.7,
+    82.7
+   ],
+   "text_tables": 82.3,
+   "charts": 61.4,
+   "nebula_minus_system": 15.6,
+   "nebula_minus_system_ci": [
+    12.4,
+    19.1
+   ],
+   "tie": false
+  }
+ },
+ "qwen32b_base": {
+  "label": "Qwen3-VL-32B (base)",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 81.5,
+   "overall_ci": [
+    77.8,
+    84.9
+   ],
+   "text_tables": 81.4,
+   "charts": 82.4,
+   "nebula_minus_system": 14.5,
+   "nebula_minus_system_ci": [
+    11.1,
+    18.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 78.5,
+   "overall_ci": [
+    74.2,
+    82.5
+   ],
+   "text_tables": 78.1,
+   "charts": 80.7,
+   "nebula_minus_system": 16.4,
+   "nebula_minus_system_ci": [
+    12.8,
+    20.3
+   ],
+   "tie": false
+  }
+ },
+ "olmocr": {
+  "label": "olmOCR",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 79.4,
+   "overall_ci": [
+    75.8,
+    82.8
+   ],
+   "text_tables": 85.1,
+   "charts": 46.4,
+   "nebula_minus_system": 16.7,
+   "nebula_minus_system_ci": [
+    13.3,
+    20.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 77.7,
+   "overall_ci": [
+    73.6,
+    81.6
+   ],
+   "text_tables": 84.0,
+   "charts": 41.5,
+   "nebula_minus_system": 17.2,
+   "nebula_minus_system_ci": [
+    13.4,
+    21.1
+   ],
+   "tie": false
+  }
+ },
+ "mistralmedium35_img": {
+  "label": "Mistral Medium 3.5",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 79.3,
+   "overall_ci": [
+    76.1,
+    82.3
+   ],
+   "text_tables": 81.8,
+   "charts": 64.7,
+   "nebula_minus_system": 16.8,
+   "nebula_minus_system_ci": [
+    13.6,
+    20.1
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 74.2,
+   "overall_ci": [
+    70.3,
+    78.0
+   ],
+   "text_tables": 76.2,
+   "charts": 62.6,
+   "nebula_minus_system": 20.7,
+   "nebula_minus_system_ci": [
+    17.1,
+    24.4
+   ],
+   "tie": false
+  }
+ },
+ "paddleocr_vl_1_8": {
+  "label": "PaddleOCR-VL 1.8",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 78.6,
+   "overall_ci": [
+    73.7,
+    82.9
+   ],
+   "text_tables": 84.6,
+   "charts": 44.0,
+   "nebula_minus_system": 17.5,
+   "nebula_minus_system_ci": [
+    13.2,
+    22.4
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 76.9,
+   "overall_ci": [
+    71.5,
+    81.8
+   ],
+   "text_tables": 83.3,
+   "charts": 39.9,
+   "nebula_minus_system": 18.0,
+   "nebula_minus_system_ci": [
+    13.2,
+    23.5
+   ],
+   "tie": false
+  }
+ },
+ "mistralsmall4_img": {
+  "label": "Mistral Small 4",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 78.4,
+   "overall_ci": [
+    74.9,
+    81.8
+   ],
+   "text_tables": 80.8,
+   "charts": 64.5,
+   "nebula_minus_system": 17.6,
+   "nebula_minus_system_ci": [
+    14.4,
+    21.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 75.6,
+   "overall_ci": [
+    71.9,
+    79.3
+   ],
+   "text_tables": 78.6,
+   "charts": 58.2,
+   "nebula_minus_system": 19.2,
+   "nebula_minus_system_ci": [
+    15.8,
+    22.8
+   ],
+   "tie": false
+  }
+ },
+ "marker_2_2": {
+  "label": "Marker 2.2",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 75.5,
+   "overall_ci": [
+    71.0,
+    79.7
+   ],
+   "text_tables": 84.0,
+   "charts": 26.6,
+   "nebula_minus_system": 20.5,
+   "nebula_minus_system_ci": [
+    16.3,
+    25.2
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 72.8,
+   "overall_ci": [
+    67.8,
+    77.4
+   ],
+   "text_tables": 81.7,
+   "charts": 21.3,
+   "nebula_minus_system": 22.1,
+   "nebula_minus_system_ci": [
+    17.5,
+    27.1
+   ],
+   "tie": false
+  }
+ },
+ "mistral_ocr": {
+  "label": "Mistral OCR",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 74.3,
+   "overall_ci": [
+    68.7,
+    79.2
+   ],
+   "text_tables": 83.2,
+   "charts": 22.2,
+   "nebula_minus_system": 21.8,
+   "nebula_minus_system_ci": [
+    16.7,
+    27.4
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 73.2,
+   "overall_ci": [
+    67.4,
+    78.5
+   ],
+   "text_tables": 82.6,
+   "charts": 18.8,
+   "nebula_minus_system": 21.7,
+   "nebula_minus_system_ci": [
+    16.5,
+    27.5
+   ],
+   "tie": false
+  }
+ },
+ "mistral_ocr41": {
+  "label": "Mistral OCR 4.1",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 74.2,
+   "overall_ci": [
+    68.6,
+    79.1
+   ],
+   "text_tables": 83.4,
+   "charts": 20.8,
+   "nebula_minus_system": 21.9,
+   "nebula_minus_system_ci": [
+    16.9,
+    27.6
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 72.8,
+   "overall_ci": [
+    66.9,
+    78.3
+   ],
+   "text_tables": 82.7,
+   "charts": 15.5,
+   "nebula_minus_system": 22.1,
+   "nebula_minus_system_ci": [
+    16.7,
+    28.0
+   ],
+   "tie": false
+  }
+ },
+ "docling_2_159": {
+  "label": "Docling 2.159",
+  "read": "Dec 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 70.8,
+   "overall_ci": [
+    65.1,
+    75.9
+   ],
+   "text_tables": 79.9,
+   "charts": 18.4,
+   "nebula_minus_system": 25.2,
+   "nebula_minus_system_ci": [
+    20.0,
+    31.0
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 68.9,
+   "overall_ci": [
+    62.8,
+    74.4
+   ],
+   "text_tables": 78.4,
+   "charts": 14.0,
+   "nebula_minus_system": 26.0,
+   "nebula_minus_system_ci": [
+    20.6,
+    32.0
+   ],
+   "tie": false
+  }
+ },
+ "marker": {
+  "label": "Marker",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 70.3,
+   "overall_ci": [
+    64.5,
+    75.6
+   ],
+   "text_tables": 79.4,
+   "charts": 17.6,
+   "nebula_minus_system": 25.7,
+   "nebula_minus_system_ci": [
+    20.4,
+    31.7
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 68.9,
+   "overall_ci": [
+    62.5,
+    74.6
+   ],
+   "text_tables": 78.5,
+   "charts": 13.0,
+   "nebula_minus_system": 26.0,
+   "nebula_minus_system_ci": [
+    20.4,
+    32.3
+   ],
+   "tie": false
+  }
+ },
+ "docling": {
+  "label": "Docling",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 66.5,
+   "overall_ci": [
+    60.9,
+    71.7
+   ],
+   "text_tables": 75.0,
+   "charts": 17.1,
+   "nebula_minus_system": 29.5,
+   "nebula_minus_system_ci": [
+    24.2,
+    35.3
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 63.9,
+   "overall_ci": [
+    57.8,
+    69.6
+   ],
+   "text_tables": 72.6,
+   "charts": 13.0,
+   "nebula_minus_system": 31.0,
+   "nebula_minus_system_ci": [
+    25.4,
+    37.0
+   ],
+   "tie": false
+  }
+ },
+ "textract": {
+  "label": "AWS Textract",
+  "read": "Jul 2026",
+  "gold_author_family": false,
+  "published": {
+   "overall": 20.5,
+   "overall_ci": [
+    17.4,
+    23.7
+   ],
+   "text_tables": 21.0,
+   "charts": 17.4,
+   "nebula_minus_system": 75.6,
+   "nebula_minus_system_ci": [
+    72.2,
+    78.8
+   ],
+   "tie": false
+  },
+  "second": {
+   "overall": 12.0,
+   "overall_ci": [
+    9.2,
+    14.9
+   ],
+   "text_tables": 12.4,
+   "charts": 9.2,
+   "nebula_minus_system": 82.9,
+   "nebula_minus_system_ci": [
+    79.9,
+    85.8
+   ],
+   "tie": false
+  }
+ }
+}
