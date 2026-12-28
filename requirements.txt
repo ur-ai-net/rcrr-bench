@@ -16,3 +16,6 @@ reducto>=0.5                          # commercial_ocr.py : Reducto
 boto3>=1.34                           # commercial_ocr.py : AWS Textract
 pymupdf>=1.24                         # commercial_ocr.py : render PDF page -> PNG for Textract (imports as `fitz`)
 # nebula_ocr.py uses only the Python standard library (urllib) — no package needed.
+anthropic>=2.25                       # convert_2026_12.py : Claude
+mistralai>=3.14                       # convert_2026_12.py : Mistral
+requests>=2.31                        # convert_2026_12.py : Google Layout Parser, Azure Content Understanding

@@ -1,0 +1,101 @@
+# December 2026 round
+
+On 24 December 2026 we read the same 99 pages again with 25 systems: new model versions, new
+versions of the document products, and Nebula Frontier as it runs in production. Twelve of July's
+systems stay in the table for comparison. All scores use the answer key of 2026-12.
+
+## Results
+
+- **Published setting** (GPT-5.4-mini answers, Gemini 3.5 Flash scores): Nebula Frontier has the
+  highest score, 96.1. It is statistically tied with Claude Opus 5.6 (95.7), Claude Sonnet 5.6
+  (95.3) and GPT-6.1 Sol (95.2).
+- **Second setting** (Gemini 3.5 Flash answers, GPT-5.4-mini scores): Azure Content Understanding
+  has the highest score, 95.8. It is ahead of Nebula Frontier (94.9) by 0.9 points [0.2, 1.7],
+  which is more than the noise. Nebula Frontier is tied with eleven other systems there.
+- In July the best other document product, Azure Document Intelligence, was 5.9 points behind
+  Nebula Frontier. In December Azure Content Understanding is 1.6 points behind in the published
+  setting and ahead in the second.
+- Gaps of about one point between the leading systems are within the noise or close to it.
+
+| # | System | Read | Overall [95% CI] | Text & tables | Charts | Second setting | Nebula Frontier (Dec) minus system | same, second setting |
+|--:|---|---|---|--:|--:|--:|---|---|
+| 1 | **Nebula Frontier** | Dec 2026 | 96.1 [95.1, 97.0] | 95.6 | 98.8 | 94.9 | - | - |
+| 2 | Claude Opus 5.6 § | Dec 2026 | 95.7 [94.6, 96.8] | 95.2 | 99.0 | 94.7 | +0.3 [-0.5, +1.2] tie | +0.2 [-0.7, +1.1] tie |
+| 3 | Claude Sonnet 5.6 § | Dec 2026 | 95.3 [94.3, 96.4] | 94.7 | 99.3 | 94.5 | +0.7 [-0.1, +1.5] tie | +0.4 [-0.5, +1.3] tie |
+| 4 | GPT-6.1 Sol | Dec 2026 | 95.2 [93.9, 96.4] | 95.1 | 95.9 | 94.3 | +0.9 [+0.0, +1.8] tie | +0.6 [-0.3, +1.5] tie |
+| 5 | Fable 5 § | Jul 2026 | 95.2 [94.0, 96.3] | 94.7 | 98.1 | 94.4 | +0.9 [+0.1, +1.7] | +0.5 [-0.4, +1.3] tie |
+| 6 | Gemini 4 Carbon § | Dec 2026 | 95.1 [93.9, 96.1] | 94.5 | 98.1 | 94.6 | +1.0 [+0.1, +2.0] | +0.3 [-0.5, +1.2] tie |
+| 7 | **Nebula Frontier** | Jul 2026 | 95.0 [93.8, 96.1] | 95.0 | 94.7 | 94.2 | +1.1 [+0.1, +2.0] | +0.6 [-0.4, +1.7] tie |
+| 8 | Claude Fable 5.2 § | Dec 2026 | 95.0 [93.8, 96.2] | 94.3 | 99.0 | 93.9 | +1.1 [+0.1, +2.0] | +1.0 [+0.1, +1.8] |
+| 9 | GPT-5.6 Sol | Jul 2026 | 94.9 [93.7, 96.0] | 94.5 | 97.1 | 93.6 | +1.1 [+0.2, +2.2] | +1.3 [+0.2, +2.4] |
+| 10 | GPT-6.3 Astra | Dec 2026 | 94.9 [93.8, 96.0] | 94.3 | 98.3 | 94.8 | +1.2 [+0.2, +2.1] | +0.1 [-0.6, +0.7] tie |
+| 11 | Gemini 3.8 Flash § | Dec 2026 | 94.9 [93.6, 96.0] | 94.4 | 97.3 | 94.4 | +1.2 [+0.3, +2.1] | +0.5 [-0.6, +1.5] tie |
+| 12 | GPT-6.2 Sol | Dec 2026 | 94.8 [93.6, 96.0] | 94.1 | 99.0 | 94.1 | +1.2 [+0.3, +2.3] | +0.8 [+0.0, +1.7] tie |
+| 13 | Gemini 4 Neon § | Dec 2026 | 94.6 [93.3, 95.8] | 93.8 | 98.8 | 94.6 | +1.5 [+0.6, +2.4] | +0.3 [-0.5, +1.1] tie |
+| 14 | Gemini 3.1 Pro § | Jul 2026 | 94.5 [93.1, 95.8] | 94.0 | 97.1 | 94.2 | +1.6 [+0.4, +2.9] | +0.6 [-0.6, +2.2] tie |
+| 15 | Azure Content Understanding | Dec 2026 | 94.5 [93.1, 95.7] | 94.0 | 97.1 | 95.8 | +1.6 [+0.4, +2.9] | -0.9 [-1.7, -0.2] |
+| 16 | Mistral Large 4 | Dec 2026 | 94.3 [92.7, 95.8] | 93.5 | 98.8 | 92.6 | +1.8 [+0.7, +2.9] | +2.3 [+0.8, +3.9] |
+| 17 | Mistral OCR 4.1, pictures described | Dec 2026 | 89.4 [86.9, 91.7] | 91.6 | 76.3 | 88.6 | +6.7 [+4.4, +9.1] | +6.3 [+3.8, +9.2] |
+| 18 | Google Layout Parser 3.5 | Dec 2026 | 89.2 [86.5, 91.7] | 91.1 | 78.5 | 90.3 | +6.8 [+4.4, +9.6] | +4.6 [+2.1, +7.6] |
+| 19 | Azure Document Intelligence | Jul 2026 | 89.1 [86.5, 91.4] | 92.5 | 69.1 | 88.2 | +7.0 [+4.6, +9.6] | +6.7 [+4.4, +9.3] |
+| 20 | **Nebula Sovereign** | Jul 2026 | 88.1 [85.1, 90.7] | 90.0 | 77.3 | 85.7 | +8.0 [+5.4, +10.9] | +9.2 [+6.3, +12.6] |
+| 21 | AWS Textract | Dec 2026 | 84.8 [81.9, 87.5] | 88.3 | 64.0 | 86.6 | +11.3 [+8.7, +14.1] | +8.3 [+5.8, +10.9] |
+| 22 | Google Layout Parser 4.0 | Dec 2026 | 84.4 [79.8, 88.4] | 87.4 | 66.7 | 84.9 | +11.7 [+7.6, +16.4] | +10.0 [+5.9, +14.8] |
+| 23 | MinerU 4.5 | Dec 2026 | 84.3 [80.7, 87.7] | 87.7 | 65.0 | 82.4 | +11.7 [+8.4, +15.4] | +12.5 [+8.9, +16.5] |
+| 24 | Google Layout Parser 3.8 | Dec 2026 | 84.2 [79.9, 87.9] | 87.3 | 65.9 | 84.9 | +11.9 [+8.1, +16.3] | +10.0 [+6.1, +14.5] |
+| 25 | Ministral 3 14B | Dec 2026 | 83.2 [80.0, 86.2] | 85.6 | 69.3 | 79.3 | +12.9 [+10.0, +16.0] | +15.6 [+12.4, +19.1] |
+| 26 | Qwen3-VL-32B (base) | Jul 2026 | 81.5 [77.8, 84.9] | 81.4 | 82.4 | 78.5 | +14.5 [+11.1, +18.3] | +16.4 [+12.8, +20.3] |
+| 27 | olmOCR | Jul 2026 | 79.4 [75.8, 82.8] | 85.1 | 46.4 | 77.7 | +16.7 [+13.3, +20.3] | +17.2 [+13.4, +21.1] |
+| 28 | Mistral Medium 3.5 | Dec 2026 | 79.3 [76.1, 82.3] | 81.8 | 64.7 | 74.2 | +16.8 [+13.6, +20.1] | +20.7 [+17.1, +24.4] |
+| 29 | PaddleOCR-VL 1.8 | Dec 2026 | 78.6 [73.7, 82.9] | 84.6 | 44.0 | 76.9 | +17.5 [+13.2, +22.4] | +18.0 [+13.2, +23.5] |
+| 30 | Mistral Small 4 | Dec 2026 | 78.4 [74.9, 81.8] | 80.8 | 64.5 | 75.6 | +17.6 [+14.4, +21.0] | +19.2 [+15.8, +22.8] |
+| 31 | Marker 2.2 | Dec 2026 | 75.5 [71.0, 79.7] | 84.0 | 26.6 | 72.8 | +20.5 [+16.3, +25.2] | +22.1 [+17.5, +27.1] |
+| 32 | Mistral OCR | Jul 2026 | 74.3 [68.7, 79.2] | 83.2 | 22.2 | 73.2 | +21.8 [+16.7, +27.4] | +21.7 [+16.5, +27.5] |
+| 33 | Mistral OCR 4.1 | Dec 2026 | 74.2 [68.6, 79.1] | 83.4 | 20.8 | 72.8 | +21.9 [+16.9, +27.6] | +22.1 [+16.7, +28.0] |
+| 34 | Docling 2.159 | Dec 2026 | 70.8 [65.1, 75.9] | 79.9 | 18.4 | 68.9 | +25.2 [+20.0, +31.0] | +26.0 [+20.6, +32.0] |
+| 35 | Marker | Jul 2026 | 70.3 [64.5, 75.6] | 79.4 | 17.6 | 68.9 | +25.7 [+20.4, +31.7] | +26.0 [+20.4, +32.3] |
+| 36 | Docling | Jul 2026 | 66.5 [60.9, 71.7] | 75.0 | 17.1 | 63.9 | +29.5 [+24.2, +35.3] | +31.0 [+25.4, +37.0] |
+| 37 | AWS Textract | Jul 2026 | 20.5 [17.4, 23.7] | 21.0 | 17.4 | 12.0 | +75.6 [+72.2, +78.8] | +82.9 [+79.9, +85.8] |
+
+Overall = all 1,408 scored questions; Charts = the 207 mapping questions on chart pages; Text &
+tables = the rest. The first three score columns are the published setting. Intervals are 95%
+cluster bootstraps over pages; differences are paired per page, and "tie" means that the interval
+includes zero. § marks the model families that helped write the gold answers (Gemini for text and
+tables, Claude for charts), all human-reviewed.
+
+## Limits and disclosures
+
+- **Nebula's prompt was tuned on this benchmark.** In July we improved Nebula Frontier's
+  conversion prompt with feedback from these questions, using general transcription rules only,
+  and production still uses those rules. The other companies' systems had no such help. The VLM
+  APIs all got one shared conversion prompt, the one in `scripts/reocr_irprompt_vlm_images.py`.
+- **Some systems are missing.** We also read the pages with newer versions of Reducto and
+  LlamaParse and with two Mistral preview models. Reducto's and LlamaIndex's terms ask for their
+  consent before benchmark results are published, and Mistral's treat information on previews as
+  confidential, so those results are not here. The Reducto and LlamaParse scores in July's report
+  are for the versions of that time and say nothing about the current ones.
+- **Settings change the score.** Mistral OCR 4.1 scores 74.2 with its default settings and 89.4
+  with picture descriptions on. Azure Content Understanding calls a model that the customer
+  chooses; we chose GPT-6.1 Sol. Every version and setting is in
+  `experiments/2026-12/systems.json`.
+- Google Layout Parser 3.8 was a release candidate.
+- Azure Document Intelligence was read again in December and returned the same output as in July
+  on every page, so its July row still holds. The other July rows were not read again.
+- The benchmark covers 99 pages of Japanese investor-relations material, and each system read them
+  once. Scores on other documents or languages can differ.
+
+## Data, and how to repeat it
+
+`experiments/2026-12/{reader}/{system}.jsonl` has every answer, in the same format as
+`experiments/v3/`. The answers were scored by both judges with the answer key of July. The 40
+scored questions whose gold answer changed in the 2026-12 key were then scored again, by the
+setting's own judge only (Gemini 3.5 Flash for GPT-5.4-mini's answers, and the reverse). The other
+judge's score is left out of those rows, and changed questions that are still in review have no
+score. Gemini 3.5 Flash was called on Vertex AI.
+
+```bash
+python scripts/results_2026_12.py     # recomputes the table and experiments/2026-12/results.json
+python scripts/convert_2026_12.py     # the exact calls that read the pages (your own API keys)
+```
+
+Corrections: contact@ur-ai.net.
