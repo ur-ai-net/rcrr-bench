@@ -80,9 +80,11 @@ tables, Claude for charts), all human-reviewed.
 ## Limits and disclosures
 
 - **Nebula's prompt was tuned on this benchmark.** In July we improved Nebula Frontier's
-  conversion prompt with feedback from these questions, using general transcription rules only,
-  and production still uses those rules. The other companies' systems had no such help. The VLM
-  APIs all got one shared conversion prompt, the one in `scripts/reocr_irprompt_vlm_images.py`.
+  conversion prompt over several rounds, using scores on these questions to decide what to keep.
+  The changes were general transcription rules, and they raised its score from 93.5
+  (`nebula_staging_sol_wp`) to 94.4 (`nebula_staging_tuned_v6`) on July's answer key. Production
+  still uses those rules. We did not adjust the other systems this way. The VLM APIs all got one
+  shared conversion prompt, the one in `scripts/reocr_irprompt_vlm_images.py`.
 - **Some versions can change.** Mistral 5 Flash and Mistral 5 Nano were public previews when we
   read the pages, and Reducto's two "latest" names point to whatever version is current. Their
   scores are for 24 December 2026.
