@@ -24,7 +24,7 @@ Frontier VLM APIs are evaluated on **page-image inputs** (300-dpi renders): real
 workloads involve PDFs over 100 pages and multiple files at once, so per-page image
 conversion is the practical deployment mode. These systems carry the `_img` suffix in
 the data files. For reference, the same VLMs measured through **vendor PDF-file
-ingestion** carry the `_ir` suffix (e.g. GPT-5.6 Sol scores 95.3 via PDF ingestion vs
+ingestion** carry the `_ir` suffix (e.g. GPT-5.6 Sol scores 95.4 via PDF ingestion vs
 94.9 on images); both conditions are fully included so the effect of the input path is
 itself verifiable. OCR products (Azure DI, Mistral OCR, ...) use their native PDF
 ingestion — that is their deployment mode.
@@ -34,19 +34,19 @@ ingestion — that is their deployment mode.
 | # | System | Overall | Text & tables | Charts |
 |---|--------|--------:|--------------:|-------:|
 | 1 | Fable 5 (VLM API, image input) §| 95.2 | 94.7 | 98.1 |
-| 2 | GPT-5.6 Sol (VLM API, image input) | 94.9 | 94.5 | 97.1 |
-| 3 | **Nebula Frontier (Ur AI orchestration)** ¹ | **94.9** | **94.9** | 94.7 |
-| 4 | Gemini 3.1 Pro (VLM API, image input) § | 94.4 | 93.9 | 97.1 |
-| 5 | Azure Document Intelligence | 88.7 | 92.1 | 69.1 |
-| 6 | **Nebula Sovereign (Ur AI, self-hosted, fine-tuned)** ¹ | 88.0 | 89.8 | 77.3 |
-| 7 | Reducto | 86.4 | 89.1 | 70.8 |
-| 8 | Qwen3-VL-32B (base) | 81.4 | 81.3 | 82.4 |
-| 9 | olmOCR | 79.3 | 84.9 | 46.4 |
-| 10 | Mistral OCR | 74.3 | 83.3 | 22.2 |
-| 11 | Marker | 70.2 | 79.2 | 17.6 |
-| 12 | Docling | 66.2 | 74.7 | 17.1 |
-| 13 | LlamaParse | 66.1 | 71.6 | 34.1 |
-| 14 | AWS Textract | 20.4 | 20.9 | 17.4 |
+| 2 | **Nebula Frontier (Ur AI orchestration)** ¹ | **95.0** | **95.0** | 94.7 |
+| 3 | GPT-5.6 Sol (VLM API, image input) | 94.9 | 94.5 | 97.1 |
+| 4 | Gemini 3.1 Pro (VLM API, image input) § | 94.5 | 94.0 | 97.1 |
+| 5 | Azure Document Intelligence | 89.1 | 92.5 | 69.1 |
+| 6 | **Nebula Sovereign (Ur AI, self-hosted, fine-tuned)** ¹ | 88.1 | 90.0 | 77.3 |
+| 7 | Reducto | 86.6 | 89.3 | 70.8 |
+| 8 | Qwen3-VL-32B (base) | 81.5 | 81.4 | 82.4 |
+| 9 | olmOCR | 79.4 | 85.1 | 46.4 |
+| 10 | Mistral OCR | 74.3 | 83.2 | 22.2 |
+| 11 | Marker | 70.3 | 79.4 | 17.6 |
+| 12 | Docling | 66.5 | 75.0 | 17.1 |
+| 13 | LlamaParse | 66.2 | 71.8 | 34.1 |
+| 14 | AWS Textract | 20.5 | 21.0 | 17.4 |
 
 ¹ Data files (see mapping below). § Gold-provenance family: the benchmark's gold answers
 were authored with Gemini 3.1 Pro (text & tables) and Fable 5 (charts) assistance, all
@@ -54,11 +54,10 @@ human-reviewed. Scores of those families are reported with this provenance discl
 (report §3); Fable 5's chart score is the chart-gold author's own and should be read as
 a reference ceiling.
 
-Rows are ordered by unrounded score (GPT-5.6 Sol 94.92, Nebula Frontier 94.89).
 Statistical framing (paired per-page cluster bootstrap, 95% intervals): Nebula Frontier
-vs Fable 5 is -0.3 [-1.3, +0.7], vs GPT-5.6 Sol 0.0 [-1.2, +1.1], vs Gemini 3.1 Pro
-+0.5 [-0.8, +1.9] — all statistical ties; vs Azure DI +6.1 [+4.0, +8.6], significant.
-Nebula Sovereign vs Azure DI overall is -0.7 [-3.8, +2.0], a statistical tie.
+vs Fable 5 is -0.2 [-1.2, +0.8], vs GPT-5.6 Sol +0.1 [-1.1, +1.2], vs Gemini 3.1 Pro
++0.5 [-0.8, +1.9] — all statistical ties; vs Azure DI +5.9 [+3.7, +8.4], significant.
+Nebula Sovereign vs Azure DI overall is -1.0 [-4.0, +1.8], a statistical tie.
 Fine-tuning effect (Sovereign vs base Qwen3-VL-32B): +6.6 [+2.6, +10.6] overall, +8.6 on
 text & tables.
 
@@ -77,16 +76,14 @@ on the page (the gold now gives both), and 3 flawed questions excluded. 42 of th
 were scored questions and 8 were in review; the scored set goes from 1,410 to 1,408.
 
 Only the gold changed. The questions, the conversions and the stored reader answers are
-as before. Every stored answer to the first 47 (all systems, both readers) was
-judged again by both judges with the same v3.1 rubric (`scripts/rejudge_key_fix.py`;
-old and new scores per answer in `experiments/v3/key_fix_2026-12_rejudge.jsonl`). The
-fourteen systems' overall scores rise by 0.2 to 0.9 points, and no paired comparison
-above changes between tie and significant. The technical report gives the numbers
-before this fix.
-
-Three of the 50 were added on 2026-12-24 (marked `added` in the JSON) and are not judged
-again yet. The scores above still use their old gold; the three questions together can
-move a system's overall score by at most 0.2 points.
+as before. Every stored answer to the 47 questions that kept a gold answer (all systems,
+both readers) was judged again by both judges with the same v3.1 rubric
+(`scripts/rejudge_key_fix.py`; old and new scores per answer in
+`experiments/v3/key_fix_2026-12_rejudge.jsonl`). All Gemini 3.5 Flash scores in that file
+are from 24 and 28 December 2026, with the served model recorded as `gemini-3.5-flash`.
+The fourteen systems' overall scores rise by 0.2 to 1.0 points, and no paired comparison
+above changes between tie and significant. The technical report gives the numbers before
+this fix.
 
 ## Data-file mapping (`experiments/v3/{reader}/{system}.jsonl`)
 
