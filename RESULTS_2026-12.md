@@ -88,7 +88,7 @@ vendor's default settings: GPT-6.1 Terra and GPT-6 Luna on 28 December 2026, Gem
 | GPT-6.1 Terra | 94.7 [93.5, 95.9] | 94.3 | 97.3 | 94.3 [93.1, 95.5] |
 | GPT-6 Luna | 93.5 [92.1, 94.9] | 94.0 | 90.6 | 93.2 [91.5, 94.7] |
 
-- They were scored on different days from the table above, and scores can move by about a point between days.
+- They were scored on different days from the table above, so they are listed separately.
 - On charts GPT-6 Luna scores 90.6, against 97.3 for GPT-6.1 Terra.
 - A page costs about $0.032 with Gemini 4 Hydrogen ($1.50 and $7.50 per million tokens), $0.0108 with GPT-6.1
   Terra ($1 and $5) and $0.0016 with GPT-6 Luna ($0.10 and $0.50). The two OpenAI prices include the charge for
