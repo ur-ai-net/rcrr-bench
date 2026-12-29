@@ -77,6 +77,56 @@ cluster bootstraps over pages; differences are paired per page, and "tie" means 
 includes zero. § marks the model families that helped write the gold answers (Gemini for text and
 tables, Claude for charts), all human-reviewed.
 
+## Price per page
+
+What one page costs a customer, in US dollars before tax, at public list prices on 24 December 2026.
+
+| System | Overall | Price per page | How it is priced |
+|---|--:|--:|---|
+| **Nebula Frontier** | 96.1 | $0.0062 | ¥1 per page, at ¥161.8 to the dollar |
+| Claude Opus 5.6 | 95.7 | $0.0605 | 5,109 input and 2,001 output tokens, at $4 and $20 per million |
+| Claude Sonnet 5.6 | 95.3 | $0.0343 | 5,109 input and 2,413 output tokens, at $2 and $10 per million |
+| GPT-6.1 Sol | 95.2 | $0.0256 | 3,251 input and 1,907 output tokens, at $2 and $10 per million |
+| Gemini 4 Carbon | 95.1 | $0.0919 | 1,327 input and 4,332 output tokens, at $4 and $20 per million |
+| Mistral 5 Flash | 95.0 | $0.0045 | 2,305 input and 6,765 output tokens, at $0.21 and $0.6 per million |
+| Claude Fable 5.2 | 95.0 | $0.1430 | 5,109 input and 2,552 output tokens, at $8 and $40 per million |
+| GPT-6.3 Astra | 94.9 | $0.1122 | 3,251 input and 2,155 output tokens, at $8 and $40 per million |
+| Gemini 3.8 Flash | 94.9 | $0.0097 | 1,300 input and 2,328 output tokens, at $0.75 and $3.75 per million; the price doubles on 1 January 2027 |
+| GPT-6.2 Sol | 94.8 | $0.0209 | 3,251 input and 1,439 output tokens, at $2 and $10 per million |
+| Gemini 4 Neon | 94.6 | $0.0752 | 1,327 input and 4,746 output tokens, at $3 and $15 per million |
+| Azure Content Understanding | 94.5 | $0.0300 | Estimate: page charge plus GPT-6.1 Sol tokens |
+| Mistral Large 4 | 94.3 | $0.0185 | 2,365 input and 8,015 output tokens, at $0.7 and $2.1 per million |
+| Mistral 5 Nano | 94.1 | $0.0031 | 2,305 input and 9,410 output tokens, at $0.105 and $0.3 per million |
+| Reducto r-1 latest | 93.7 | $0.0100 | Per page |
+| Reducto r-1 | 93.5 | $0.0100 | Per page |
+| LlamaParse Agentic Plus | 93.2 | $0.03125 | Per page |
+| Mistral OCR 4.1, pictures described | 89.4 | $0.0050 | Per page |
+| LlamaParse Agentic | 89.3 | $0.0125 | Per page |
+| Google Layout Parser 3.5 | 89.2 | $0.0100 | Per page |
+| LlamaParse Cost-effective | 86.7 | $0.00375 | Per page |
+| Reducto r-1 mini | 86.5 | $0.0010 | Per page |
+| AWS Textract | 84.8 | $0.0150 | Per page |
+| Google Layout Parser 4.0 | 84.4 | $0.0100 | Per page |
+| MinerU 4.5 | 84.3 | - | Self-hosted: you pay for the hardware |
+| Google Layout Parser 3.8 | 84.2 | $0.0100 | Per page |
+| LlamaParse Fast | 84.1 | $0.00125 | Per page |
+| Ministral 3 14B | 83.2 | $0.0007 | 2,365 input and 1,292 output tokens, at $0.2 and $0.2 per million |
+| Reducto r-1 mini latest | 82.6 | $0.0010 | Per page |
+| Mistral Medium 3.5 | 79.3 | $0.0115 | 2,377 input and 1,059 output tokens, at $1.5 and $7.5 per million |
+| PaddleOCR-VL 1.8 | 78.6 | - | Self-hosted: you pay for the hardware |
+| Mistral Small 4 | 78.4 | $0.0009 | 2,377 input and 997 output tokens, at $0.15 and $0.6 per million |
+| Marker 2.2 | 75.5 | - | Self-hosted: you pay for the hardware |
+| Mistral OCR 4.1 | 74.2 | $0.0040 | Per page |
+| Docling 2.159 | 70.8 | - | Self-hosted: you pay for the hardware |
+
+Token counts are the averages that each API reported over the 99 pages, with the settings of this round. A
+denser page or a longer prompt costs more. We did not save the token usage of Azure Content
+Understanding, so its price is an estimate. The four self-hosted tools ran on our own computers, and we did not
+record their speed. July's systems are not in this table because their usage was not recorded; Azure
+Document Intelligence cost $0.0100 per page when we read the pages again in December.
+
+The same numbers are in `experiments/2026-12/prices.csv`.
+
 ## Limits and disclosures
 
 - **Nebula's prompt was tuned on this benchmark.** In July we improved Nebula Frontier's

@@ -1,0 +1,36 @@
+name,label,billing,usd_per_1m_input_tokens,usd_per_1m_output_tokens,mean_input_tokens,mean_output_tokens,usd_per_page,note
+nebula_prod_2026_12,Nebula Frontier,page,,,,,0.00618,"JPY 1 a page before tax, at JPY 161.8 to the dollar"
+opus56_img,Claude Opus 5.6,token,4.0,20.0,5109,2001,0.06046,
+sonnet56_img,Claude Sonnet 5.6,token,2.0,10.0,5109,2413,0.03434,
+gpt61sol_img,GPT-6.1 Sol,token,2.0,10.0,3251,1907,0.02558,
+gemini4carbon_img,Gemini 4 Carbon,token,4.0,20.0,1327,4332,0.09194,
+mistral5flash_img,Mistral 5 Flash,token,0.21,0.6,2305,6765,0.00454,
+fable52_img,Claude Fable 5.2,token,8.0,40.0,5109,2552,0.14297,
+gpt63astra_img,GPT-6.3 Astra,token,8.0,40.0,3251,2155,0.11221,
+gemini38flash_img,Gemini 3.8 Flash,token,0.75,3.75,1300,2328,0.0097,List price until 31 December 2026; it doubles on 1 January 2027
+gpt62sol_img,GPT-6.2 Sol,token,2.0,10.0,3251,1439,0.02089,
+gemini4neon_img,Gemini 4 Neon,token,3.0,15.0,1327,4746,0.07517,
+azure_cu,Azure Content Understanding,page,,,,,0.03,Estimate: the page charge plus GPT-6.1 Sol tokens; the token usage was not saved
+mistrallarge4_img,Mistral Large 4,token,0.7,2.1,2365,8015,0.01849,
+mistral5nano_img,Mistral 5 Nano,token,0.105,0.3,2305,9410,0.00307,
+reducto_r1_latest,Reducto r-1 latest,page,,,,,0.01,
+reducto_r1,Reducto r-1,page,,,,,0.01,
+llamaparse_agentic_plus,LlamaParse Agentic Plus,page,,,,,0.03125,
+mistral_ocr41_annot,"Mistral OCR 4.1, pictures described",page,,,,,0.005,
+llamaparse_agentic,LlamaParse Agentic,page,,,,,0.0125,
+google_layout35,Google Layout Parser 3.5,page,,,,,0.01,
+llamaparse_cost_effective,LlamaParse Cost-effective,page,,,,,0.00375,
+reducto_r1_mini,Reducto r-1 mini,page,,,,,0.001,
+textract_2026_12,AWS Textract,page,,,,,0.015,
+google_layout40,Google Layout Parser 4.0,page,,,,,0.01,
+mineru_4,MinerU 4.5,self-hosted,,,,,,You pay for the hardware; speed not recorded
+google_layout38,Google Layout Parser 3.8,page,,,,,0.01,
+llamaparse_fast,LlamaParse Fast,page,,,,,0.00125,
+ministral14b_img,Ministral 3 14B,token,0.2,0.2,2365,1292,0.00073,
+reducto_r1_mini_latest,Reducto r-1 mini latest,page,,,,,0.001,
+mistralmedium35_img,Mistral Medium 3.5,token,1.5,7.5,2377,1059,0.01151,
+paddleocr_vl_1_8,PaddleOCR-VL 1.8,self-hosted,,,,,,You pay for the hardware; speed not recorded
+mistralsmall4_img,Mistral Small 4,token,0.15,0.6,2377,997,0.00095,
+marker_2_2,Marker 2.2,self-hosted,,,,,,You pay for the hardware; speed not recorded
+mistral_ocr41,Mistral OCR 4.1,page,,,,,0.004,
+docling_2_159,Docling 2.159,self-hosted,,,,,,You pay for the hardware; speed not recorded
