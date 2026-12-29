@@ -23,14 +23,14 @@ llamaparse_cost_effective,LlamaParse Cost-effective,page,,,,,0.00375,
 reducto_r1_mini,Reducto r-1 mini,page,,,,,0.001,
 textract_2026_12,AWS Textract,page,,,,,0.015,
 google_layout40,Google Layout Parser 4.0,page,,,,,0.01,
-mineru_4,MinerU 4.5,self-hosted,,,,,,You pay for the hardware; speed not recorded
+mineru_4,MinerU 4.5,self-hosted,,,,,0.00163,"Server cost: 6.9 seconds a page on a Google Cloud g2-standard-8 (NVIDIA L4) at $0.8536 an hour, timed 29 December 2026"
 google_layout38,Google Layout Parser 3.8,page,,,,,0.01,
 llamaparse_fast,LlamaParse Fast,page,,,,,0.00125,
 ministral14b_img,Ministral 3 14B,token,0.2,0.2,2365,1292,0.00073,
 reducto_r1_mini_latest,Reducto r-1 mini latest,page,,,,,0.001,
 mistralmedium35_img,Mistral Medium 3.5,token,1.5,7.5,2377,1059,0.01151,
-paddleocr_vl_1_8,PaddleOCR-VL 1.8,self-hosted,,,,,,You pay for the hardware; speed not recorded
+paddleocr_vl_1_8,PaddleOCR-VL 1.8,self-hosted,,,,,0.00084,"Server cost: 3.5 seconds a page on a Google Cloud g2-standard-8 (NVIDIA L4) at $0.8536 an hour, timed 29 December 2026"
 mistralsmall4_img,Mistral Small 4,token,0.15,0.6,2377,997,0.00095,
-marker_2_2,Marker 2.2,self-hosted,,,,,,You pay for the hardware; speed not recorded
+marker_2_2,Marker 2.2,self-hosted,,,,,0.00181,"Server cost: 7.7 seconds a page on a Google Cloud g2-standard-8 (NVIDIA L4) at $0.8536 an hour, timed 29 December 2026"
 mistral_ocr41,Mistral OCR 4.1,page,,,,,0.004,
-docling_2_159,Docling 2.159,self-hosted,,,,,,You pay for the hardware; speed not recorded
+docling_2_159,Docling 2.159,self-hosted,,,,,0.00076,"Server cost: 3.2 seconds a page on a Google Cloud g2-standard-8 (NVIDIA L4) at $0.8536 an hour, timed 29 December 2026"

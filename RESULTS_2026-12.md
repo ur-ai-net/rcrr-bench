@@ -107,22 +107,29 @@ What one page costs a customer, in US dollars before tax, at public list prices 
 | Reducto r-1 mini | 86.5 | $0.0010 | Per page |
 | AWS Textract | 84.8 | $0.0150 | Per page |
 | Google Layout Parser 4.0 | 84.4 | $0.0100 | Per page |
-| MinerU 4.5 | 84.3 | - | Self-hosted: you pay for the hardware |
+| MinerU 4.5 | 84.3 | $0.0016 | Self-hosted: 6.9 seconds a page on a server at $0.8536 an hour |
 | Google Layout Parser 3.8 | 84.2 | $0.0100 | Per page |
 | LlamaParse Fast | 84.1 | $0.00125 | Per page |
 | Ministral 3 14B | 83.2 | $0.0007 | 2,365 input and 1,292 output tokens, at $0.2 and $0.2 per million |
 | Reducto r-1 mini latest | 82.6 | $0.0010 | Per page |
 | Mistral Medium 3.5 | 79.3 | $0.0115 | 2,377 input and 1,059 output tokens, at $1.5 and $7.5 per million |
-| PaddleOCR-VL 1.8 | 78.6 | - | Self-hosted: you pay for the hardware |
+| PaddleOCR-VL 1.8 | 78.6 | $0.0008 | Self-hosted: 3.5 seconds a page on a server at $0.8536 an hour |
 | Mistral Small 4 | 78.4 | $0.0009 | 2,377 input and 997 output tokens, at $0.15 and $0.6 per million |
-| Marker 2.2 | 75.5 | - | Self-hosted: you pay for the hardware |
+| Marker 2.2 | 75.5 | $0.0018 | Self-hosted: 7.7 seconds a page on a server at $0.8536 an hour |
 | Mistral OCR 4.1 | 74.2 | $0.0040 | Per page |
-| Docling 2.159 | 70.8 | - | Self-hosted: you pay for the hardware |
+| Docling 2.159 | 70.8 | $0.0008 | Self-hosted: 3.2 seconds a page on a server at $0.8536 an hour |
 
 Token counts are the averages that each API reported over the 99 pages, with the settings of this round. A
 denser page or a longer prompt costs more. We did not save the token usage of Azure Content
-Understanding, so its price is an estimate. The four self-hosted tools ran on our own computers, and we did not
-record their speed. July's systems are not in this table because their usage was not recorded; Azure
+Understanding, so its price is an estimate.
+
+For the four self-hosted tools, the price is the server's cost only; check each tool's licence before commercial
+use. We timed them on 29 December 2026 on the same 99 pages, one page at a time, on a Google Cloud server with
+an NVIDIA L4 (g2-standard-8, $0.8536 an hour on demand). Set-up and idle time are not included. MinerU's time
+includes its start-up, less than a minute in all. Processing several pages at once or renting another server changes these prices.
+Their scores still come from the December run on our own computers.
+
+July's systems are not in this table because their usage was not recorded; Azure
 Document Intelligence cost $0.0100 per page when we read the pages again in December.
 
 The same numbers are in `experiments/2026-12/prices.csv`.
