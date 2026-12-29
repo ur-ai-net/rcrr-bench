@@ -78,7 +78,7 @@ for n in out:
 def gap(r):
     if "tie" not in r: return "-"
     lo, hi = r["nebula_minus_system_ci"]
-    return f"{r['nebula_minus_system']:+.1f} [{lo:+.1f}, {hi:+.1f}]{' tie' if r['tie'] else ''}"
+    return f"{r['nebula_minus_system']:+.1f} [{lo:+.1f}, {hi:+.1f}]"
 
 print("| # | System | Read | Overall [95% CI] | Text & tables | Charts | Second setting | "
       "Nebula Frontier (Dec) minus system | same, second setting |")

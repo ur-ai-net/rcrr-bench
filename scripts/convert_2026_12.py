@@ -245,6 +245,8 @@ VLMS = {
     "gpt63astra_img": (call_openai, "gpt-6.3-astra"),
     "gemini4carbon_img": (call_gemini, "gemini-4-carbon"), "gemini4neon_img": (call_gemini, "gemini-4-neon"),
     "gemini38flash_img": (call_gemini, "gemini-3.8-flash"),
+    "gemini4hydrogen_img": (call_gemini, "gemini-4-hydrogen"),   # 29 December
+    "gpt61terra_img": (call_openai, "gpt-6.1-terra"), "gpt6luna_img": (call_openai, "gpt-6-luna"),   # 28 December
     "fable52_img": (call_anthropic, "claude-fable-5-2"), "opus56_img": (call_anthropic, "claude-opus-5-6"),
     "sonnet56_img": (call_anthropic, "claude-sonnet-5-6"),
     "mistrallarge4_img": (call_mistral, "mistral-large-4-0"), "mistralmedium35_img": (call_mistral, "mistral-medium-2604"),

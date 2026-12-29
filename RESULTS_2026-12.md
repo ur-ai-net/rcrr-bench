@@ -7,11 +7,11 @@ systems stay in the table for comparison. All scores use the answer key of 2026-
 ## Results
 
 - **Published setting** (GPT-5.4-mini answers, Gemini 3.5 Flash scores): Nebula Frontier has the
-  highest score, 96.1. It is statistically tied with Claude Opus 5.6 (95.7), Claude Sonnet 5.6
-  (95.3) and GPT-6.1 Sol (95.2).
+  highest score, 96.1. Claude Opus 5.6 (95.7), Claude Sonnet 5.6 (95.3) and GPT-6.1 Sol (95.2)
+  follow.
 - **Second setting** (Gemini 3.5 Flash answers, GPT-5.4-mini scores): Azure Content Understanding
   has the highest score, 95.8. It is ahead of Nebula Frontier (94.9) by 0.9 points [0.2, 1.7],
-  which is more than the noise. Nebula Frontier is tied with twelve other systems there.
+  which is more than the noise.
 - In July the best other document product, Azure Document Intelligence, was 5.9 points behind
   Nebula Frontier. In December Azure Content Understanding is 1.6 points behind in the published
   setting and ahead in the second.
@@ -22,20 +22,20 @@ systems stay in the table for comparison. All scores use the answer key of 2026-
 | # | System | Read | Overall [95% CI] | Text & tables | Charts | Second setting | Nebula Frontier (Dec) minus system | same, second setting |
 |--:|---|---|---|--:|--:|--:|---|---|
 | 1 | **Nebula Frontier** | Dec 2026 | 96.1 [95.1, 97.0] | 95.6 | 98.8 | 94.9 | - | - |
-| 2 | Claude Opus 5.6 § | Dec 2026 | 95.7 [94.6, 96.8] | 95.2 | 99.0 | 94.7 | +0.3 [-0.5, +1.2] tie | +0.2 [-0.7, +1.1] tie |
-| 3 | Claude Sonnet 5.6 § | Dec 2026 | 95.3 [94.3, 96.4] | 94.7 | 99.3 | 94.5 | +0.7 [-0.1, +1.5] tie | +0.4 [-0.5, +1.3] tie |
-| 4 | GPT-6.1 Sol | Dec 2026 | 95.2 [93.9, 96.4] | 95.1 | 95.9 | 94.3 | +0.9 [+0.0, +1.8] tie | +0.6 [-0.3, +1.5] tie |
-| 5 | Fable 5 § | Jul 2026 | 95.2 [94.0, 96.3] | 94.7 | 98.1 | 94.4 | +0.9 [+0.1, +1.7] | +0.5 [-0.4, +1.3] tie |
-| 6 | Gemini 4 Carbon § | Dec 2026 | 95.1 [93.9, 96.1] | 94.5 | 98.1 | 94.6 | +1.0 [+0.1, +2.0] | +0.3 [-0.5, +1.2] tie |
-| 7 | Mistral 5 Flash | Dec 2026 | 95.0 [93.8, 96.2] | 94.7 | 97.1 | 94.3 | +1.0 [+0.1, +1.9] | +0.6 [-0.4, +1.6] tie |
-| 8 | **Nebula Frontier** | Jul 2026 | 95.0 [93.8, 96.1] | 95.0 | 94.7 | 94.2 | +1.1 [+0.1, +2.0] | +0.6 [-0.4, +1.7] tie |
+| 2 | Claude Opus 5.6 § | Dec 2026 | 95.7 [94.6, 96.8] | 95.2 | 99.0 | 94.7 | +0.3 [-0.5, +1.2] | +0.2 [-0.7, +1.1] |
+| 3 | Claude Sonnet 5.6 § | Dec 2026 | 95.3 [94.3, 96.4] | 94.7 | 99.3 | 94.5 | +0.7 [-0.1, +1.5] | +0.4 [-0.5, +1.3] |
+| 4 | GPT-6.1 Sol | Dec 2026 | 95.2 [93.9, 96.4] | 95.1 | 95.9 | 94.3 | +0.9 [+0.0, +1.8] | +0.6 [-0.3, +1.5] |
+| 5 | Fable 5 § | Jul 2026 | 95.2 [94.0, 96.3] | 94.7 | 98.1 | 94.4 | +0.9 [+0.1, +1.7] | +0.5 [-0.4, +1.3] |
+| 6 | Gemini 4 Carbon § | Dec 2026 | 95.1 [93.9, 96.1] | 94.5 | 98.1 | 94.6 | +1.0 [+0.1, +2.0] | +0.3 [-0.5, +1.2] |
+| 7 | Mistral 5 Flash | Dec 2026 | 95.0 [93.8, 96.2] | 94.7 | 97.1 | 94.3 | +1.0 [+0.1, +1.9] | +0.6 [-0.4, +1.6] |
+| 8 | **Nebula Frontier** | Jul 2026 | 95.0 [93.8, 96.1] | 95.0 | 94.7 | 94.2 | +1.1 [+0.1, +2.0] | +0.6 [-0.4, +1.7] |
 | 9 | Claude Fable 5.2 § | Dec 2026 | 95.0 [93.8, 96.2] | 94.3 | 99.0 | 93.9 | +1.1 [+0.1, +2.0] | +1.0 [+0.1, +1.8] |
 | 10 | GPT-5.6 Sol | Jul 2026 | 94.9 [93.7, 96.0] | 94.5 | 97.1 | 93.6 | +1.1 [+0.2, +2.2] | +1.3 [+0.2, +2.4] |
-| 11 | GPT-6.3 Astra | Dec 2026 | 94.9 [93.8, 96.0] | 94.3 | 98.3 | 94.8 | +1.2 [+0.2, +2.1] | +0.1 [-0.6, +0.7] tie |
-| 12 | Gemini 3.8 Flash § | Dec 2026 | 94.9 [93.6, 96.0] | 94.4 | 97.3 | 94.4 | +1.2 [+0.3, +2.1] | +0.5 [-0.6, +1.5] tie |
-| 13 | GPT-6.2 Sol | Dec 2026 | 94.8 [93.6, 96.0] | 94.1 | 99.0 | 94.1 | +1.2 [+0.3, +2.3] | +0.8 [+0.0, +1.7] tie |
-| 14 | Gemini 4 Neon § | Dec 2026 | 94.6 [93.3, 95.8] | 93.8 | 98.8 | 94.6 | +1.5 [+0.6, +2.4] | +0.3 [-0.5, +1.1] tie |
-| 15 | Gemini 3.1 Pro § | Jul 2026 | 94.5 [93.1, 95.8] | 94.0 | 97.1 | 94.2 | +1.6 [+0.4, +2.9] | +0.6 [-0.6, +2.2] tie |
+| 11 | GPT-6.3 Astra | Dec 2026 | 94.9 [93.8, 96.0] | 94.3 | 98.3 | 94.8 | +1.2 [+0.2, +2.1] | +0.1 [-0.6, +0.7] |
+| 12 | Gemini 3.8 Flash § | Dec 2026 | 94.9 [93.6, 96.0] | 94.4 | 97.3 | 94.4 | +1.2 [+0.3, +2.1] | +0.5 [-0.6, +1.5] |
+| 13 | GPT-6.2 Sol | Dec 2026 | 94.8 [93.6, 96.0] | 94.1 | 99.0 | 94.1 | +1.2 [+0.3, +2.3] | +0.8 [+0.0, +1.7] |
+| 14 | Gemini 4 Neon § | Dec 2026 | 94.6 [93.3, 95.8] | 93.8 | 98.8 | 94.6 | +1.5 [+0.6, +2.4] | +0.3 [-0.5, +1.1] |
+| 15 | Gemini 3.1 Pro § | Jul 2026 | 94.5 [93.1, 95.8] | 94.0 | 97.1 | 94.2 | +1.6 [+0.4, +2.9] | +0.6 [-0.6, +2.2] |
 | 16 | Azure Content Understanding | Dec 2026 | 94.5 [93.1, 95.7] | 94.0 | 97.1 | 95.8 | +1.6 [+0.4, +2.9] | -0.9 [-1.7, -0.2] |
 | 17 | Mistral Large 4 | Dec 2026 | 94.3 [92.7, 95.8] | 93.5 | 98.8 | 92.6 | +1.8 [+0.7, +2.9] | +2.3 [+0.8, +3.9] |
 | 18 | Mistral 5 Nano | Dec 2026 | 94.1 [92.8, 95.4] | 94.0 | 94.7 | 93.8 | +1.9 [+1.0, +2.9] | +1.1 [+0.1, +2.2] |
@@ -73,9 +73,85 @@ systems stay in the table for comparison. All scores use the answer key of 2026-
 
 Overall = all 1,408 scored questions; Charts = the 207 mapping questions on chart pages; Text &
 tables = the rest. The first three score columns are the published setting. Intervals are 95%
-cluster bootstraps over pages; differences are paired per page, and "tie" means that the interval
-includes zero. § marks the model families that helped write the gold answers (Gemini for text and
+cluster bootstraps over pages; differences are paired per page. An interval
+that includes zero is within the noise. § marks the model families that helped write the gold answers (Gemini for text and
 tables, Claude for charts), all human-reviewed.
+
+## Three more models
+
+We read the same 99 pages with three more models, using the same prompt as the other VLM APIs and each
+vendor's default settings: GPT-6.1 Terra and GPT-6 Luna on 28 December 2026, Gemini 4 Hydrogen on 29 December.
+
+| System | Overall [95% CI] | Text & tables | Charts | Second setting [95% CI] |
+|---|---|--:|--:|---|
+| Gemini 4 Hydrogen § | 94.7 [93.6, 95.8] | 94.2 | 98.1 | 95.0 [93.9, 96.1] |
+| GPT-6.1 Terra | 94.7 [93.5, 95.9] | 94.3 | 97.3 | 94.3 [93.1, 95.5] |
+| GPT-6 Luna | 93.5 [92.1, 94.9] | 94.0 | 90.6 | 93.2 [91.5, 94.7] |
+
+- They were scored on different days from the table above, so they are listed separately.
+- On charts GPT-6 Luna scores 90.6, against 97.3 for GPT-6.1 Terra.
+- A page costs about $0.032 with Gemini 4 Hydrogen ($1.50 and $7.50 per million tokens), $0.0108 with GPT-6.1
+  Terra ($1 and $5) and $0.0016 with GPT-6 Luna ($0.10 and $0.50). The two OpenAI prices include the charge for
+  storing input in the cache, which the price table below leaves out.
+- We also tried Gemini Helium. It reached its output limit on 13 of the 59 pages we sent, so we stopped, and it
+  has no score.
+
+## Price per page
+
+What one page costs a customer, in US dollars before tax, at public list prices on 24 December 2026.
+
+| System | Overall | Price per page | How it is priced |
+|---|--:|--:|---|
+| **Nebula Frontier** | 96.1 | $0.0062 | ¥1 per page, at ¥161.8 to the dollar |
+| Claude Opus 5.6 | 95.7 | $0.0605 | 5,109 input and 2,001 output tokens, at $4 and $20 per million |
+| Claude Sonnet 5.6 | 95.3 | $0.0343 | 5,109 input and 2,413 output tokens, at $2 and $10 per million |
+| GPT-6.1 Sol | 95.2 | $0.0256 | 3,251 input and 1,907 output tokens, at $2 and $10 per million |
+| Gemini 4 Carbon | 95.1 | $0.0919 | 1,327 input and 4,332 output tokens, at $4 and $20 per million |
+| Mistral 5 Flash | 95.0 | $0.0045 | 2,305 input and 6,765 output tokens, at $0.21 and $0.6 per million |
+| Claude Fable 5.2 | 95.0 | $0.1430 | 5,109 input and 2,552 output tokens, at $8 and $40 per million |
+| GPT-6.3 Astra | 94.9 | $0.1122 | 3,251 input and 2,155 output tokens, at $8 and $40 per million |
+| Gemini 3.8 Flash | 94.9 | $0.0097 | 1,300 input and 2,328 output tokens, at $0.75 and $3.75 per million; the price doubles on 1 January 2027 |
+| GPT-6.2 Sol | 94.8 | $0.0209 | 3,251 input and 1,439 output tokens, at $2 and $10 per million |
+| Gemini 4 Neon | 94.6 | $0.0752 | 1,327 input and 4,746 output tokens, at $3 and $15 per million |
+| Azure Content Understanding | 94.5 | $0.0300 | Estimate: page charge plus GPT-6.1 Sol tokens |
+| Mistral Large 4 | 94.3 | $0.0185 | 2,365 input and 8,015 output tokens, at $0.7 and $2.1 per million |
+| Mistral 5 Nano | 94.1 | $0.0031 | 2,305 input and 9,410 output tokens, at $0.105 and $0.3 per million |
+| Reducto r-1 latest | 93.7 | $0.0100 | Per page |
+| Reducto r-1 | 93.5 | $0.0100 | Per page |
+| LlamaParse Agentic Plus | 93.2 | $0.03125 | Per page |
+| Mistral OCR 4.1, pictures described | 89.4 | $0.0050 | Per page |
+| LlamaParse Agentic | 89.3 | $0.0125 | Per page |
+| Google Layout Parser 3.5 | 89.2 | $0.0100 | Per page |
+| LlamaParse Cost-effective | 86.7 | $0.00375 | Per page |
+| Reducto r-1 mini | 86.5 | $0.0010 | Per page |
+| AWS Textract | 84.8 | $0.0150 | Per page |
+| Google Layout Parser 4.0 | 84.4 | $0.0100 | Per page |
+| MinerU 4.5 | 84.3 | $0.0016 | Self-hosted: 6.9 seconds a page on a server at $0.8536 an hour |
+| Google Layout Parser 3.8 | 84.2 | $0.0100 | Per page |
+| LlamaParse Fast | 84.1 | $0.00125 | Per page |
+| Ministral 3 14B | 83.2 | $0.0007 | 2,365 input and 1,292 output tokens, at $0.2 and $0.2 per million |
+| Reducto r-1 mini latest | 82.6 | $0.0010 | Per page |
+| Mistral Medium 3.5 | 79.3 | $0.0115 | 2,377 input and 1,059 output tokens, at $1.5 and $7.5 per million |
+| PaddleOCR-VL 1.8 | 78.6 | $0.0008 | Self-hosted: 3.5 seconds a page on a server at $0.8536 an hour |
+| Mistral Small 4 | 78.4 | $0.0009 | 2,377 input and 997 output tokens, at $0.15 and $0.6 per million |
+| Marker 2.2 | 75.5 | $0.0018 | Self-hosted: 7.7 seconds a page on a server at $0.8536 an hour |
+| Mistral OCR 4.1 | 74.2 | $0.0040 | Per page |
+| Docling 2.159 | 70.8 | $0.0008 | Self-hosted: 3.2 seconds a page on a server at $0.8536 an hour |
+
+Token counts are the averages that each API reported over the 99 pages, with the settings of this round. A
+denser page or a longer prompt costs more. We did not save the token usage of Azure Content
+Understanding, so its price is an estimate.
+
+For the four self-hosted tools, the price is the server's cost only; check each tool's licence before commercial
+use. We timed them on 29 December 2026 on the same 99 pages, one page at a time, on a Google Cloud server with
+an NVIDIA L4 (g2-standard-8, $0.8536 an hour on demand). Set-up and idle time are not included. MinerU's time
+includes its start-up, less than a minute in all. Processing several pages at once or renting another server changes these prices.
+Their scores still come from the December run on our own computers.
+
+July's systems are not in this table because their usage was not recorded; Azure
+Document Intelligence cost $0.0100 per page when we read the pages again in December.
+
+The same numbers are in `experiments/2026-12/prices.csv`.
 
 ## Limits and disclosures
 
@@ -96,8 +172,8 @@ tables, Claude for charts), all human-reviewed.
 - Google Layout Parser 3.8 was a release candidate.
 - Azure Document Intelligence was read again in December and returned the same output as in July
   on every page, so its July row still holds. The other July rows were not read again.
-- The benchmark covers 99 pages of Japanese investor-relations material, and each system read them
-  once. Scores on other documents or languages can differ.
+- The benchmark covers 99 pages of Japanese investor-relations material, and each score comes from
+  one reading. Scores on other documents or languages can differ.
 
 ## Data, and how to repeat it
 
@@ -106,10 +182,12 @@ tables, Claude for charts), all human-reviewed.
 scored questions whose gold answer changed in the 2026-12 key were then scored again, by the
 setting's own judge only (Gemini 3.5 Flash for GPT-5.4-mini's answers, and the reverse). The other
 judge's score is left out of those rows, and changed questions that are still in review have no
-score. Gemini 3.5 Flash was called on Vertex AI.
+score. Gemini 3.5 Flash was called on Vertex AI. `experiments/2026-12-more-models/` has the
+three added models in the same format.
 
 ```bash
 python scripts/results_2026_12.py     # recomputes the table and experiments/2026-12/results.json
+python scripts/more_models_2026_12.py  # recomputes the table of the three added models
 python scripts/convert_2026_12.py     # the exact calls that read the pages (your own API keys)
 ```
 
