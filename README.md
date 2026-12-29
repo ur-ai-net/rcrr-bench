@@ -120,8 +120,7 @@ experiments/v3/{reader}/{system}.jsonl   per-question answers + both judges' sco
 experiments/controls/       fairness audits (2 model families), contamination control,
                             judge-calibration pilot
 experiments/2026-12/        the December 2026 round: answers, scores, versions, results
-experiments/2026-12-second-run/  six leading systems run again, and Gemini 4 Hydrogen
-experiments/2026-12-28-openai-models/  GPT-6.1 Terra and GPT-6 Luna
+experiments/2026-12-more-models/  Gemini 4 Hydrogen, GPT-6.1 Terra and GPT-6 Luna
 scripts/                    the full evaluation harness
 ```
 
@@ -132,8 +131,7 @@ pip install -r requirements.txt
 python scripts/headline_v3.py         # the headline table and paired comparisons above
 python scripts/analyze_v3.py          # all reader x judge configs and question subsets
 python scripts/results_2026_12.py     # the December 2026 round (RESULTS_2026-12.md)
-python scripts/second_run_2026_12.py  # its second run
-python scripts/openai_models_2026_12.py  # GPT-6.1 Terra and GPT-6 Luna
+python scripts/more_models_2026_12.py  # Gemini 4 Hydrogen, GPT-6.1 Terra and GPT-6 Luna
 ```
 
 ## Re-run the evaluation (your own API keys)

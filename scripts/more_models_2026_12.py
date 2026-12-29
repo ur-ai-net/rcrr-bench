@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""GPT-6.1 Terra and GPT-6 Luna as page readers, 28 December 2026. Both settings, 1,408 questions,
-answer key of 2026-12, 95% cluster bootstrap over pages (B=10000). Offline; no API keys. Writes
-experiments/2026-12-28-openai-models/results.json and prints the table in RESULTS_2026-12.md.
-Usage: python openai_models_2026_12.py"""
+"""Gemini 4 Hydrogen, GPT-6.1 Terra and GPT-6 Luna as page readers, 28 and 29 December 2026. Both
+settings, 1,408 questions, answer key of 2026-12, 95% cluster bootstrap over pages (B=10000). Offline; no API keys. Writes
+experiments/2026-12-more-models/results.json and prints the table in RESULTS_2026-12.md.
+Usage: python more_models_2026_12.py"""
 import json, random
 from collections import defaultdict
 from pathlib import Path
-DIR = Path(__file__).resolve().parents[1] / "experiments" / "2026-12-28-openai-models"
-LABELS = {"gpt61terra_img": "GPT-6.1 Terra", "gpt6luna_img": "GPT-6 Luna"}
+DIR = Path(__file__).resolve().parents[1] / "experiments" / "2026-12-more-models"
+LABELS = {"gemini4hydrogen_img": "Gemini 4 Hydrogen §", "gpt61terra_img": "GPT-6.1 Terra", "gpt6luna_img": "GPT-6 Luna"}
 SETTINGS = {"published": ("gpt54mini", "gemini35flash"), "second": ("gemini35flash", "gpt54mini")}
 
 def load(path, judge):
@@ -29,6 +29,7 @@ out = {n: {} for n in LABELS}
 for setting, (reader, judge) in SETTINGS.items():
     runs = {n: load(DIR / reader / f"{n}.jsonl", judge) for n in LABELS}
     docs = sorted(runs["gpt61terra_img"])
+    assert all(sorted(run) == docs for run in runs.values())
     random.seed(20260705)
     samples = [[random.choice(docs) for _ in docs] for _ in range(10000)]
     for n, run in runs.items():

@@ -1,4 +1,24 @@
 {
+ "gemini4hydrogen_img": {
+  "published": {
+   "overall": 94.7,
+   "overall_ci": [
+    93.6,
+    95.8
+   ],
+   "text_tables": 94.2,
+   "charts": 98.1
+  },
+  "second": {
+   "overall": 95.0,
+   "overall_ci": [
+    93.9,
+    96.1
+   ],
+   "text_tables": 94.5,
+   "charts": 98.1
+  }
+ },
  "gpt61terra_img": {
   "published": {
    "overall": 94.7,
