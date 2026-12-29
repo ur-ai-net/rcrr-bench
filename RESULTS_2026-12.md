@@ -77,6 +77,35 @@ cluster bootstraps over pages; differences are paired per page, and "tie" means 
 includes zero. § marks the model families that helped write the gold answers (Gemini for text and
 tables, Claude for charts), all human-reviewed.
 
+## Second run
+
+On 29 December 2026 we ran six of the leading systems again in the published setting: new conversions,
+new answers, new scores. Gemini 4 Hydrogen was added in this run.
+
+| System | First run | Second run | First run's pages, scored again | Nebula Frontier's lead, second run | Nebula Frontier's lead, both runs averaged |
+|---|--:|--:|--:|---|---|
+| **Nebula Frontier** | 96.1 | 95.7 | 95.8 | - | - |
+| Claude Opus 5.6 § | 95.7 | 94.7 | 94.6 | +1.0 [-0.0, +2.0] | +0.7 [-0.1, +1.4] |
+| Claude Sonnet 5.6 § | 95.3 | 94.9 | - | +0.8 [-0.2, +1.8] | +0.8 [+0.2, +1.4] |
+| GPT-6.1 Sol | 95.2 | 94.9 | - | +0.8 [-0.1, +1.7] | +0.8 [+0.2, +1.5] |
+| Mistral 5 Flash | 95.0 | 94.5 | - | +1.1 [+0.1, +2.2] | +1.1 [+0.4, +1.8] |
+| Azure Content Understanding | 94.5 | 93.9 | - | +1.8 [+0.7, +2.9] | +1.7 [+0.7, +2.8] |
+| Gemini 4 Hydrogen § | - | 94.7 | - | +0.9 [+0.0, +1.8] | - |
+
+- All six scored lower than in the first run, by 0.4 to 1.1 points. Nebula Frontier has the highest score
+  in both.
+- Part of this comes from the scoring. We scored the first run's pages again, unchanged: Nebula Frontier went
+  from 96.1 to 95.8, and Claude Opus 5.6 from 95.7 to 94.6. Most of the difference is in questions where
+  GPT-5.4-mini worded its answer differently. The vendors reported the same model names on both days, and we
+  do not know the cause.
+- Compare scores only within one run. Gemini 4 Hydrogen's 94.7 does not belong in the table above.
+- Averaged over both runs, Nebula Frontier's lead over Claude Opus 5.6 is within the noise. Its lead over the
+  other four is 0.8 to 1.7 points, more than the noise.
+- In the second setting Gemini 4 Hydrogen scores 95.0. The other six were not run again there. A page costs
+  about $0.032 at list prices ($1.50 and $7.50 per million tokens).
+- We also tried Gemini Helium with the same prompt and Google's default settings. It reached its output limit
+  on 13 of the 59 pages we sent, so we stopped, and it has no score.
+
 ## Price per page
 
 What one page costs a customer, in US dollars before tax, at public list prices on 24 December 2026.
@@ -153,7 +182,7 @@ The same numbers are in `experiments/2026-12/prices.csv`.
 - Google Layout Parser 3.8 was a release candidate.
 - Azure Document Intelligence was read again in December and returned the same output as in July
   on every page, so its July row still holds. The other July rows were not read again.
-- The benchmark covers 99 pages of Japanese investor-relations material, and each system read them
+- The benchmark covers 99 pages of Japanese investor-relations material, and most systems read them
   once. Scores on other documents or languages can differ.
 
 ## Data, and how to repeat it
@@ -163,10 +192,12 @@ The same numbers are in `experiments/2026-12/prices.csv`.
 scored questions whose gold answer changed in the 2026-12 key were then scored again, by the
 setting's own judge only (Gemini 3.5 Flash for GPT-5.4-mini's answers, and the reverse). The other
 judge's score is left out of those rows, and changed questions that are still in review have no
-score. Gemini 3.5 Flash was called on Vertex AI.
+score. Gemini 3.5 Flash was called on Vertex AI. `experiments/2026-12-second-run/` has the second run in the
+same format, and `first_run_pages_scored_again/` in it has the two systems scored again.
 
 ```bash
 python scripts/results_2026_12.py     # recomputes the table and experiments/2026-12/results.json
+python scripts/second_run_2026_12.py  # recomputes the second run's table
 python scripts/convert_2026_12.py     # the exact calls that read the pages (your own API keys)
 ```
 
