@@ -106,6 +106,22 @@ new answers, new scores. Gemini 4 Hydrogen was added in this run.
 - We also tried Gemini Helium with the same prompt and Google's default settings. It reached its output limit
   on 13 of the 59 pages we sent, so we stopped, and it has no score.
 
+## GPT-6.1 Terra and GPT-6 Luna
+
+On 28 December 2026 we read the same 99 pages with two cheaper OpenAI models, with the same prompt as the
+other VLM APIs and OpenAI's default settings.
+
+| System | Overall [95% CI] | Text & tables | Charts | Second setting [95% CI] |
+|---|---|--:|--:|---|
+| GPT-6.1 Terra | 94.7 [93.5, 95.9] | 94.3 | 97.3 | 94.3 [93.1, 95.5] |
+| GPT-6 Luna | 93.5 [92.1, 94.9] | 94.0 | 90.6 | 93.2 [91.5, 94.7] |
+
+- They were scored on a different day from both runs above. The systems we ran twice moved by 0.4 to 1.1
+  points between days, so small gaps to the tables above mean nothing.
+- On charts Luna scores 90.6, against 97.3 for Terra.
+- A page costs about $0.0108 with Terra ($1 and $5 per million tokens) and $0.0016 with Luna ($0.10 and
+  $0.50). This includes OpenAI's charge for storing input in its cache, which the price table below leaves out.
+
 ## Price per page
 
 What one page costs a customer, in US dollars before tax, at public list prices on 24 December 2026.
@@ -194,10 +210,12 @@ setting's own judge only (Gemini 3.5 Flash for GPT-5.4-mini's answers, and the r
 judge's score is left out of those rows, and changed questions that are still in review have no
 score. Gemini 3.5 Flash was called on Vertex AI. `experiments/2026-12-second-run/` has the second run in the
 same format, and `first_run_pages_scored_again/` in it has the two systems scored again.
+`experiments/2026-12-28-openai-models/` has GPT-6.1 Terra and GPT-6 Luna.
 
 ```bash
 python scripts/results_2026_12.py     # recomputes the table and experiments/2026-12/results.json
 python scripts/second_run_2026_12.py  # recomputes the second run's table
+python scripts/openai_models_2026_12.py  # recomputes the GPT-6.1 Terra and GPT-6 Luna table
 python scripts/convert_2026_12.py     # the exact calls that read the pages (your own API keys)
 ```
 

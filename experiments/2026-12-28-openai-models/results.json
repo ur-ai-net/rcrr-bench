@@ -1,0 +1,42 @@
+{
+ "gpt61terra_img": {
+  "published": {
+   "overall": 94.7,
+   "overall_ci": [
+    93.5,
+    95.9
+   ],
+   "text_tables": 94.3,
+   "charts": 97.3
+  },
+  "second": {
+   "overall": 94.3,
+   "overall_ci": [
+    93.1,
+    95.5
+   ],
+   "text_tables": 93.8,
+   "charts": 97.1
+  }
+ },
+ "gpt6luna_img": {
+  "published": {
+   "overall": 93.5,
+   "overall_ci": [
+    92.1,
+    94.9
+   ],
+   "text_tables": 94.0,
+   "charts": 90.6
+  },
+  "second": {
+   "overall": 93.2,
+   "overall_ci": [
+    91.5,
+    94.7
+   ],
+   "text_tables": 93.7,
+   "charts": 90.1
+  }
+ }
+}
